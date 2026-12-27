@@ -1,0 +1,14 @@
+{
+  "name": "lantern-beat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "《灯影节拍》— 原创四轨浏览器原生节奏游戏 + 可复现 AI 试玩基准（ClawHunt #15360）",
+  "type": "module",
+  "scripts": {
+    "charts": "python tools/build_charts.py",
+    "replays": "node tools/make_replays.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "replay:perfect": "node tools/replay.mjs tests/replays/all-perfect.json",
+    "verify": "python tools/verify_bundle.py"
+  }
+}

@@ -1,0 +1,117 @@
+{
+ "version": 1,
+ "note": "《灯影节拍》原创谱面 — 生成脚本 tools/build_charts.py（确定性）",
+ "songs": [
+  {
+   "key": "opening",
+   "title": "灯市初上",
+   "subtitle": "Lanterns Rising",
+   "bpm": 96,
+   "blurb": "上元初更，灯市开张。四轨慢板入门，适合熟悉判定。",
+   "charts": [
+    {
+     "difficulty": "入门",
+     "level": 2,
+     "file": "charts/opening/easy.json",
+     "noteCount": 64,
+     "durationMs": 99000
+    },
+    {
+     "difficulty": "中等",
+     "level": 5,
+     "file": "charts/opening/normal.json",
+     "noteCount": 96,
+     "durationMs": 97000
+    },
+    {
+     "difficulty": "困难",
+     "level": 8,
+     "file": "charts/opening/hard.json",
+     "noteCount": 128,
+     "durationMs": 93000
+    },
+    {
+     "difficulty": "专家",
+     "level": 11,
+     "file": "charts/opening/expert.json",
+     "noteCount": 176,
+     "durationMs": 97000
+    }
+   ]
+  },
+  {
+   "key": "rain",
+   "title": "雨打青瓦",
+   "subtitle": "Rain on Tiles",
+   "bpm": 128,
+   "blurb": "雨点沿檐角落下，节奏渐密。八分音符与长按交替。",
+   "charts": [
+    {
+     "difficulty": "入门",
+     "level": 3,
+     "file": "charts/rain/easy.json",
+     "noteCount": 80,
+     "durationMs": 98000
+    },
+    {
+     "difficulty": "中等",
+     "level": 6,
+     "file": "charts/rain/normal.json",
+     "noteCount": 112,
+     "durationMs": 98000
+    },
+    {
+     "difficulty": "困难",
+     "level": 9,
+     "file": "charts/rain/hard.json",
+     "noteCount": 180,
+     "durationMs": 97000
+    },
+    {
+     "difficulty": "专家",
+     "level": 12,
+     "file": "charts/rain/expert.json",
+     "noteCount": 240,
+     "durationMs": 94000
+    }
+   ]
+  },
+  {
+   "key": "longstreet",
+   "title": "长街灯火",
+   "subtitle": "Long Street Lights",
+   "bpm": 150,
+   "blurb": "长街彻夜通明。高速连打、双押与长按的终章。",
+   "charts": [
+    {
+     "difficulty": "入门",
+     "level": 4,
+     "file": "charts/longstreet/easy.json",
+     "noteCount": 96,
+     "durationMs": 99000
+    },
+    {
+     "difficulty": "中等",
+     "level": 7,
+     "file": "charts/longstreet/normal.json",
+     "noteCount": 150,
+     "durationMs": 101000
+    },
+    {
+     "difficulty": "困难",
+     "level": 10,
+     "file": "charts/longstreet/hard.json",
+     "noteCount": 224,
+     "durationMs": 100000
+    },
+    {
+     "difficulty": "专家",
+     "level": 13,
+     "file": "charts/longstreet/expert.json",
+     "noteCount": 300,
+     "durationMs": 97000
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="《灯影节拍》— 原创四轨浏览器原生 Canvas 节奏游戏参考成品">
+  <title>灯影节拍 · Lantern Beat</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="app">
+  <canvas id="game" width="960" height="640" aria-label="灯影节拍：四轨下落式节奏游戏画面"></canvas>
+
+  <!-- 选曲 -->
+  <section id="menu" class="screen menu-screen hidden" aria-label="选曲">
+    <header class="menu-head">
+      <div class="eyebrow">LANTERN BEAT <span>·</span> 原创四轨节奏游戏</div>
+      <h1>灯影<span class="gold">节拍</span></h1>
+      <p class="lede">上元灯会，长街如昼。以指尖点亮灯影，应和鼓点 — 四轨落下，愿你全连。</p>
+    </header>
+
+    <div id="songList" class="song-list"></div>
+
+    <footer class="menu-foot">
+      <div><kbd>D</kbd><kbd>F</kbd><kbd>J</kbd><kbd>K</kbd> / 方向键 击打 &nbsp;·&nbsp; <kbd>P</kbd> 暂停 &nbsp;·&nbsp; <kbd>R</kbd> 重开 &nbsp;·&nbsp; <kbd>Esc</kbd> 返回</div>
+      <div class="right">3 首原创曲 · 4 档难度 · 100% Canvas 程序化绘制</div>
+    </footer>
+  </section>
+
+  <!-- 游玩时右上角的暂停按钮、触屏/鼠标轨道按钮 -->
+  <div id="playUI" class="play-ui hidden">
+    <button id="btnPause" class="ghost-btn" type="button">⏸ 暂停 <kbd>P</kbd></button>
+    <div id="laneButtons" class="lane-buttons" aria-label="轨道点击区">
+      <button type="button" data-lane="0" aria-label="轨道 1：D"></button>
+      <button type="button" data-lane="1" aria-label="轨道 2：F"></button>
+      <button type="button" data-lane="2" aria-label="轨道 3：J"></button>
+      <button type="button" data-lane="3" aria-label="轨道 4：K"></button>
+    </div>
+  </div>
+
+  <!-- 暂停 -->
+  <div id="pauseOverlay" class="pause-overlay hidden">
+    <div class="pause-card">
+      <div class="eyebrow">PAUSED</div>
+      <h2>已暂停</h2>
+      <p>灯影定格。深呼吸，再出发。</p>
+      <div class="pause-actions">
+        <button id="btnResume" class="btn primary" type="button">继续 <kbd>P</kbd></button>
+        <button id="btnRestart" class="btn" type="button">重开 <kbd>R</kbd></button>
+        <button id="btnQuit" class="btn" type="button">返回选曲 <kbd>Esc</kbd></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 结算 -->
+  <section id="result" class="screen result-screen hidden" aria-label="结算">
+    <div class="result-wrap">
+      <div class="result-kicker">曲 终 <span>·</span> RESULT</div>
+      <div class="result-card">
+        <div id="resRank" class="res-rank">S</div>
+        <div class="res-main">
+          <div class="res-songline">
+            <span id="resSong" class="res-song">灯市初上 · 困难 Lv.8</span>
+            <span id="resBadge" class="res-badge"></span>
+          </div>
+          <div class="res-stats">
+            <div><span>得分</span><b id="resScore">0</b></div>
+            <div><span>准确率</span><b id="resAcc">0.00%</b></div>
+            <div><span>最大连击</span><b id="resCombo">0</b></div>
+          </div>
+          <div class="res-judges">
+            <span class="j perfect">PERFECT <b id="resPerfect">0</b></span>
+            <span class="j great">GREAT <b id="resGreat">0</b></span>
+            <span class="j good">GOOD <b id="resGood">0</b></span>
+            <span class="j miss">MISS <b id="resMiss">0</b></span>
+          </div>
+        </div>
+      </div>
+      <div id="resBest" class="res-best"></div>
+      <div class="res-actions">
+        <button id="btnRetry" class="btn primary" type="button">再试一次 <kbd>R</kbd></button>
+        <button id="btnMenu" class="btn" type="button">返回选曲 <kbd>Esc</kbd></button>
+      </div>
+    </div>
+  </section>
+
+  <div id="loading" class="loading">灯影加载中…</div>
+  <div id="fatal" class="fatal hidden"></div>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

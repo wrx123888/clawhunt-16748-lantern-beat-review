@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "note": "Starter 示例索引：只含 1 首曲目 / 1 档难度。完整 12 张谱面见仓库根目录 charts/index.json（参考成品）。",
+ "songs": [
+  {
+   "key": "opening",
+   "title": "灯市初上",
+   "subtitle": "Lanterns Rising",
+   "bpm": 96,
+   "blurb": "上元初更，灯市开张。四轨慢板入门，适合熟悉判定。",
+   "charts": [
+    {
+     "difficulty": "入门",
+     "level": 2,
+     "file": "charts/opening/easy.json",
+     "noteCount": 64,
+     "durationMs": 99000
+    }
+   ]
+  }
+ ]
+}

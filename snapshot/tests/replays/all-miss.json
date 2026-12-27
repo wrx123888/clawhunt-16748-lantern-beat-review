@@ -1,0 +1,5 @@
+{
+ "description": "opening-hard：不发送任何按键 → 全部 MISS。",
+ "chart": "charts/opening/hard.json",
+ "events": []
+}

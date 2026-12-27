@@ -1,0 +1,398 @@
+{
+ "id": "opening-easy",
+ "title": "灯市初上",
+ "subtitle": "Lanterns Rising",
+ "artist": "灯影节拍 · 原创曲目",
+ "bpm": 96,
+ "difficulty": "入门",
+ "level": 2,
+ "durationMs": 99000,
+ "notes": [
+  {
+   "id": 1,
+   "timeMs": 2625,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 2,
+   "timeMs": 3875,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 3,
+   "timeMs": 4500,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 4,
+   "timeMs": 5750,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 5,
+   "timeMs": 7625,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 6,
+   "timeMs": 8875,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 7,
+   "timeMs": 10125,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 8,
+   "timeMs": 10750,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 9,
+   "timeMs": 11375,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 10,
+   "timeMs": 12000,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 11,
+   "timeMs": 12625,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 12,
+   "timeMs": 13250,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 13,
+   "timeMs": 15125,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 14,
+   "timeMs": 15750,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 15,
+   "timeMs": 17000,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 16,
+   "timeMs": 19500,
+   "lane": 2,
+   "type": "hold",
+   "durationMs": 625
+  },
+  {
+   "id": 17,
+   "timeMs": 21375,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 18,
+   "timeMs": 22000,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 19,
+   "timeMs": 24500,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 20,
+   "timeMs": 25125,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 21,
+   "timeMs": 25750,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 22,
+   "timeMs": 26375,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 23,
+   "timeMs": 27625,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 24,
+   "timeMs": 30125,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 25,
+   "timeMs": 30750,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 26,
+   "timeMs": 33250,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 27,
+   "timeMs": 33875,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 28,
+   "timeMs": 34500,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 29,
+   "timeMs": 35125,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 30,
+   "timeMs": 35750,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 31,
+   "timeMs": 38875,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 32,
+   "timeMs": 40125,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 33,
+   "timeMs": 42625,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 34,
+   "timeMs": 43875,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 35,
+   "timeMs": 44500,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 36,
+   "timeMs": 45125,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 37,
+   "timeMs": 47625,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 38,
+   "timeMs": 50125,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 39,
+   "timeMs": 50750,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 40,
+   "timeMs": 51375,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 41,
+   "timeMs": 52625,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 42,
+   "timeMs": 56375,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 43,
+   "timeMs": 57625,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 44,
+   "timeMs": 58250,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 45,
+   "timeMs": 59500,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 46,
+   "timeMs": 60750,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 47,
+   "timeMs": 63250,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 48,
+   "timeMs": 67000,
+   "lane": 1,
+   "type": "hold",
+   "durationMs": 625
+  },
+  {
+   "id": 49,
+   "timeMs": 71375,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 50,
+   "timeMs": 75125,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 51,
+   "timeMs": 76375,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 52,
+   "timeMs": 77000,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 53,
+   "timeMs": 79500,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 54,
+   "timeMs": 82000,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 55,
+   "timeMs": 83250,
+   "lane": 0,
+   "type": "tap"
+  },
+  {
+   "id": 56,
+   "timeMs": 83875,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 57,
+   "timeMs": 85750,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 58,
+   "timeMs": 86375,
+   "lane": 2,
+   "type": "tap"
+  },
+  {
+   "id": 59,
+   "timeMs": 87625,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 60,
+   "timeMs": 89500,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 61,
+   "timeMs": 92000,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 62,
+   "timeMs": 92625,
+   "lane": 3,
+   "type": "tap"
+  },
+  {
+   "id": 63,
+   "timeMs": 93875,
+   "lane": 1,
+   "type": "tap"
+  },
+  {
+   "id": 64,
+   "timeMs": 95750,
+   "lane": 1,
+   "type": "tap"
+  }
+ ]
+}

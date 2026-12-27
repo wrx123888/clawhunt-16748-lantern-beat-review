@@ -1,0 +1,7 @@
+﻿date: 2026-12-26 03:25:20 +08:00
+os: Microsoft Windows NT 10.0.26300.0
+ps: 5.1.26100.10248
+python: Python 3.12.10
+node: v22.24.0
+npm: 10.9.9
+chrome: 158.0.8127.108

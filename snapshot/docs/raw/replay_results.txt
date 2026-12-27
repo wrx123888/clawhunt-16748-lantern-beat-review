@@ -1,0 +1,3 @@
+﻿all-perfect => {"accuracy":100,"maxCombo":128,"rank":"S"}
+one-miss => {"accuracy":99.22,"maxCombo":127,"rank":"S"}
+all-miss => {"accuracy":0,"maxCombo":0,"rank":"D"}
