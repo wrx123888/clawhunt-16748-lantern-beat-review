@@ -1,0 +1,14 @@
+[repro] python -X utf8 C:\Users\Administrator\Documents\deepseek-harness\default-workspace\douyin-note\lead_deliverables\16748-lantern-beat-review\tools\review_playtest.py --out C:\Users\Administrator\Documents\deepseek-harness\default-workspace\douyin-note\lead_deliverables\16748-lantern-beat-review\review\reproduced
+[repro] cwd C:\Users\Administrator\Documents\deepseek-harness\default-workspace\douyin-note\lead_deliverables\16748-lantern-beat-review
+BROWSER 158.0.8127.108 PORT 56519 COMMIT 397921009b050c4b4baeb53ed27f777c8893f979
+START S1 at +0.4s
+END S1: state=result checks=17 fails=0 console=2 page_errors=0 t=94.5s
+START S2 at +94.5s
+END S2: state=result checks=19 fails=0 console=1 page_errors=0 t=195.9s
+START S3 at +195.9s
+END S3: state=multiple checks=4 fails=0 console=1 page_errors=0 t=489.6s
+DONE 489.9 s
+[repro] S1-opening-hard: checks=17 failures=0 result={"totalNotes":128,"judged":128,"perfect":125,"great":1,"good":1,"miss":1,"score":126100,"maxCombo":120,"accuracy":98.52,"rank":"S","fullCombo":false,"allPerfect":false,"completed":true}
+[repro] S2-rain-normal-pause-restart: checks=19 failures=0 result={"totalNotes":112,"judged":112,"perfect":112,"great":0,"good":0,"miss":0,"score":112000,"maxCombo":112,"accuracy":100,"rank":"S","fullCombo":true,"allPerfect":true,"completed":true}
+[repro] S3-longstreet-expert-persistence: checks=4 failures=0 result=null
+[repro] PASS: 3 scenario summaries, 40 checks, 0 failures. Raw output: C:\Users\Administrator\Documents\deepseek-harness\default-workspace\douyin-note\lead_deliverables\16748-lantern-beat-review\review\reproduced

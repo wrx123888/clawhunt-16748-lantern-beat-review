@@ -1,0 +1,53 @@
+{
+  "actions": [
+    {
+      "state": "menu",
+      "chart": null,
+      "res": false,
+      "step": "initial_menu"
+    },
+    {
+      "state": "play",
+      "chart": "opening-easy",
+      "res": false,
+      "step": "after_Enter_in_menu",
+      "ok": true
+    },
+    {
+      "state": "menu",
+      "chart": null,
+      "res": false,
+      "step": "after_Escape_to_menu"
+    },
+    {
+      "state": "play",
+      "chart": "opening-easy",
+      "res": false,
+      "step": "after_Space_in_menu",
+      "ok": true
+    },
+    {
+      "state": "result",
+      "chart": "opening-easy",
+      "res": true,
+      "step": "after_autoComplete_result",
+      "ok": true
+    },
+    {
+      "state": "play",
+      "chart": "opening-easy",
+      "res": true,
+      "step": "after_Enter_in_result",
+      "ok": true
+    },
+    {
+      "state": "menu",
+      "chart": null,
+      "res": true,
+      "step": "after_Escape_from_play_to_menu",
+      "ok": true
+    }
+  ],
+  "ok": true,
+  "note": "Playwright real keyboard press events; result state entered via game debugAutoComplete for confirm-key path only."
+}

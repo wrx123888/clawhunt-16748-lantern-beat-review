@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "note": "evidence_ids used by review/scores.json map here",
+  "items": [
+    {
+      "id": "EV-S1-RUN",
+      "path": "review/sessions/S1-opening-hard/run.json",
+      "description": "S1 原始运行记录：17项检查、最终结果与DOM、console错误"
+    },
+    {
+      "id": "EV-S1-SHOTS",
+      "path": "review/sessions/S1-opening-hard/04-result.png",
+      "description": "S1 结算页实拍 1280×800"
+    },
+    {
+      "id": "EV-S2-RUN",
+      "path": "review/sessions/S2-rain-normal-pause-restart/run.json",
+      "description": "S2 原始运行记录：19项检查、暂停时钟与音频调度1014条"
+    },
+    {
+      "id": "EV-S2-AUDIO",
+      "path": "review/sessions/S2-rain-normal-pause-restart/run.json",
+      "description": "同文件 audio_log：暂停前后振荡器频率序列；关键处直接引用其 audio_log 字段"
+    },
+    {
+      "id": "EV-S2-SHOTS",
+      "path": "review/sessions/S2-rain-normal-pause-restart/04-paused.png",
+      "description": "S2 暂停覆盖层实拍"
+    },
+    {
+      "id": "EV-S3-RUN",
+      "path": "review/sessions/S3-longstreet-expert-persistence/run.json",
+      "description": "S3 原始运行记录：all-perfect / one-miss / all-miss 三局与刷新持久化"
+    },
+    {
+      "id": "EV-S3-SHOTS",
+      "path": "review/sessions/S3-longstreet-expert-persistence/all-perfect-result.png",
+      "description": "S3 300音符全局结算实拍"
+    },
+    {
+      "id": "EV-NODE",
+      "path": "review/evidence/node-tests.txt",
+      "description": "本次重跑原包 node --test：24 pass / 0 fail"
+    },
+    {
+      "id": "EV-BROWSER",
+      "path": "review/evidence/browser-tests-summary.json",
+      "description": "本次重跑原包 tests.html：PASS 12/12"
+    },
+    {
+      "id": "EV-REPLAY",
+      "path": "review/evidence/replay-results.txt",
+      "description": "本次重跑三份 replay fixture 的实际 stdout"
+    },
+    {
+      "id": "EV-VERIFY",
+      "path": "review/evidence/verify-bundle.txt",
+      "description": "原包 verify_bundle.py：49 项检查 PASS"
+    },
+    {
+      "id": "EV-POINTER",
+      "path": "review/evidence/pointer-path.json",
+      "description": "真实鼠标 pointerdown/up 轨道按钮：note1 PERFECT delta 9ms"
+    },
+    {
+      "id": "EV-KEYBOARD",
+      "path": "review/evidence/keyboard-confirm.json",
+      "description": "真实 Enter/Space/Escape 菜单与结算键盘路径实测"
+    },
+    {
+      "id": "EV-A11Y",
+      "path": "review/evidence/contrast-and-a11y-static.json",
+      "description": "静态对比度计算与可访问性源码观察；不是屏幕阅读器测试"
+    },
+    {
+      "id": "EV-SRC-MAIN",
+      "path": "snapshot/reference/src/main.js",
+      "description": "源文件：startChart / togglePause / loop 代码路径"
+    },
+    {
+      "id": "EV-SRC-AUDIO",
+      "path": "snapshot/reference/src/audio.js",
+      "description": "源文件：startMusic 重置 _step=0 后 tick()"
+    },
+    {
+      "id": "EV-SRC-TEST",
+      "path": "snapshot/tests/engine.test.mjs",
+      "description": "原包 Node 逻辑测试，重跑证据见 EV-NODE"
+    },
+    {
+      "id": "EV-TASK",
+      "path": "snapshot/docs/task.md",
+      "description": "被评审任务规范 R1–R14"
+    },
+    {
+      "id": "EV-RUBRIC",
+      "path": "snapshot/docs/playtest-rubric.md",
+      "description": "原包公开标注的10维rubric，review/rubric.md 原样沿用"
+    }
+  ]
+}

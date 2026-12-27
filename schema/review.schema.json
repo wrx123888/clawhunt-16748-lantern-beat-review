@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:16748:review.schema.json",
+  "title": "Lantern Beat review scores",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "review_id",
+    "order_id",
+    "target",
+    "reviewer",
+    "reviewed_at",
+    "version_commit",
+    "scope",
+    "scale",
+    "dimensions",
+    "total_score",
+    "mean_score",
+    "threshold_check",
+    "redline_checks",
+    "strengths",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "review_id": {
+      "const": "16748-lantern-beat-review"
+    },
+    "order_id": {
+      "const": 16748
+    },
+    "version_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "dimensions": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "id",
+          "dimension",
+          "score",
+          "max_score",
+          "threshold_check",
+          "evidence_ids",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^D(0[1-9]|10)$"
+          },
+          "dimension": {
+            "type": "string",
+            "minLength": 1
+          },
+          "score": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10
+          },
+          "max_score": {
+            "const": 10
+          },
+          "threshold_check": {
+            "type": "object"
+          },
+          "evidence_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^EV-[A-Z0-9-]+$"
+            }
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 10
+          }
+        }
+      }
+    },
+    "total_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "mean_score": {
+      "type": "number"
+    },
+    "threshold_check": {
+      "type": "object",
+      "required": [
+        "score_ge_80",
+        "no_redlines",
+        "verdict"
+      ],
+      "properties": {
+        "score_ge_80": {
+          "type": "boolean"
+        },
+        "no_redlines": {
+          "type": "boolean"
+        },
+        "verdict": {
+          "enum": [
+            "PASS",
+            "FAIL"
+          ]
+        }
+      }
+    },
+    "redline_checks": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "description",
+          "triggered",
+          "evidence_ids",
+          "note"
+        ]
+      }
+    }
+  }
+}

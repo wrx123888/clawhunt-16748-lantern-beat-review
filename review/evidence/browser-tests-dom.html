@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PASS 12/12 · 灯影节拍 · 浏览器测试</title>
+<style>
+  :root { color-scheme: dark; }
+  body { background: #071020; color: #e8eefb; font-family: "Microsoft YaHei", system-ui, sans-serif; margin: 0; padding: 32px; }
+  main { max-width: 960px; margin: 0 auto; }
+  h1 { color: #ffd166; letter-spacing: .06em; margin-bottom: .2em; }
+  p.lead { color: #9fb4d6; margin-top: 0; }
+  li { padding: 6px 10px; margin: 4px 0; border-radius: 8px; background: #0e1a30; border-left: 4px solid #3c5a86; list-style: none; }
+  li.ok { border-left-color: #4be3a1; }
+  li.fail { border-left-color: #ff6b7a; background: #351220; }
+  #summary { font-size: 1.5rem; font-weight: 700; padding: 14px 18px; border-radius: 12px; background: #0e1a30; display: inline-block; }
+  #summary.pass { color: #4be3a1; }
+  #summary.fail { color: #ff6b7a; }
+  code { background: #12233e; padding: 1px 5px; border-radius: 4px; }
+  footer { margin-top: 30px; color: #7f96b9; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>灯影节拍 · 浏览器验收测试</h1>
+  <p class="lead">零依赖 · 直接导入 <code>reference/src</code> 模块（ES modules） · 12 项断言 · 请经 HTTP 打开本页</p>
+  <p class="lead">启动：<code>python -m http.server 8000</code>，然后访问 <code>http://localhost:8000/tests.html</code></p>
+  <ul id="results" aria-live="polite"><li class="ok">PASS  01 谱面索引：3 首歌 × 4 档 = 12 张，validateChart 全部通过</li><li class="ok">PASS  02 谱面统计：共 1846 个音符，chartStats 与索引一致</li><li class="ok">PASS  03 判定窗口边界：45→PERFECT、46→GREAT、90→GREAT、91→GOOD、135→GOOD、136→null</li><li class="ok">PASS  04 单 tap PERFECT：score 1000 / accuracy 100 / S / allPerfect</li><li class="ok">PASS  05 三档命中：955→PERFECT / 2070→GREAT / 3125→GOOD，score 2100 / 70% / C</li><li class="ok">PASS  06 超时自动 MISS、连击清零、完成判定</li><li class="ok">PASS  07 长按 advance 到期自动完成（按起手等级结算，满分）</li><li class="ok">PASS  08 长按提前松手 → MISS（early-release）</li><li class="ok">PASS  09 长按在 endMs−135 之后松手 → 按起手 holdGrade（GREAT）hold-release 结算</li><li class="ok">PASS  10 全 PERFECT 重放（opening/hard）：accuracy 100 / maxCombo 128 / rank S</li><li class="ok">PASS  11 one-miss 重放：127 PERFECT / 1 MISS / 99.22% / rank S / maxCombo 127</li><li class="ok">PASS  12 确定性：同一重放两次 deepEqual，且不修改 chart / events 入参</li></ul>
+  <p id="summary" class="pass">PASS 12/12</p>
+  <details><summary>原始 JSON</summary><pre id="json">{
+  "passed": 12,
+  "failed": 0,
+  "total": 12,
+  "results": [
+    {
+      "name": "01 谱面索引：3 首歌 × 4 档 = 12 张，validateChart 全部通过",
+      "ok": true
+    },
+    {
+      "name": "02 谱面统计：共 1846 个音符，chartStats 与索引一致",
+      "ok": true
+    },
+    {
+      "name": "03 判定窗口边界：45→PERFECT、46→GREAT、90→GREAT、91→GOOD、135→GOOD、136→null",
+      "ok": true
+    },
+    {
+      "name": "04 单 tap PERFECT：score 1000 / accuracy 100 / S / allPerfect",
+      "ok": true
+    },
+    {
+      "name": "05 三档命中：955→PERFECT / 2070→GREAT / 3125→GOOD，score 2100 / 70% / C",
+      "ok": true
+    },
+    {
+      "name": "06 超时自动 MISS、连击清零、完成判定",
+      "ok": true
+    },
+    {
+      "name": "07 长按 advance 到期自动完成（按起手等级结算，满分）",
+      "ok": true
+    },
+    {
+      "name": "08 长按提前松手 → MISS（early-release）",
+      "ok": true
+    },
+    {
+      "name": "09 长按在 endMs−135 之后松手 → 按起手 holdGrade（GREAT）hold-release 结算",
+      "ok": true
+    },
+    {
+      "name": "10 全 PERFECT 重放（opening/hard）：accuracy 100 / maxCombo 128 / rank S",
+      "ok": true
+    },
+    {
+      "name": "11 one-miss 重放：127 PERFECT / 1 MISS / 99.22% / rank S / maxCombo 127",
+      "ok": true
+    },
+    {
+      "name": "12 确定性：同一重放两次 deepEqual，且不修改 chart / events 入参",
+      "ok": true
+    }
+  ]
+}</pre></details>
+  <footer>本页不导入任何第三方库；与 <code>node --test "tests/*.test.mjs"</code> 互补（Node 24 项 / 浏览器 12 项）。</footer>
+</main>
+<script type="module">
+import { validateChart, chartStats } from './reference/src/chart.js';
+import { WINDOW, SCORE, judgeDelta, rankFor } from './reference/src/constants.js';
+import { RhythmEngine, perfectEvents, simulateReplay } from './reference/src/engine.js';
+
+const list = document.getElementById('results');
+const summaryEl = document.getElementById('summary');
+const jsonEl = document.getElementById('json');
+
+const results = [];
+let failed = 0;
+
+function eq(actual, expected, message = '') {
+  if (actual !== expected) {
+    throw new Error(`${message} expected ${JSON.stringify(expected)} but got ${JSON.stringify(actual)}`);
+  }
+}
+
+async function record(name, fn) {
+  try {
+    await fn();
+    results.push({ name, ok: true });
+    const li = document.createElement('li');
+    li.className = 'ok';
+    li.textContent = 'PASS  ' + name;
+    list.appendChild(li);
+  } catch (error) {
+    failed++;
+    results.push({ name, ok: false, error: String(error && error.stack || error) });
+    const li = document.createElement('li');
+    li.className = 'fail';
+    li.textContent = 'FAIL  ' + name + ' — ' + (error && error.message || error);
+    list.appendChild(li);
+  }
+}
+
+const mini = (notes) => ({
+  id: 'mini', title: 'Mini', bpm: 120, difficulty: '入门', level: 1, durationMs: 4000, notes,
+});
+const tap = (id, timeMs, lane) => ({ id, timeMs, lane, type: 'tap' });
+const hold = (id, timeMs, lane, durationMs) => ({ id, timeMs, lane, type: 'hold', durationMs });
+
+const index = await (await fetch('./charts/index.json')).json();
+const openingHard = await (await fetch('./charts/opening/hard.json')).json();
+
+await record('01 谱面索引：3 首歌 × 4 档 = 12 张，validateChart 全部通过', async () => {
+  eq(index.songs.length, 3);
+  let n = 0;
+  for (const song of index.songs) {
+    eq(song.charts.length, 4);
+    for (const meta of song.charts) {
+      const chart = await (await fetch('./' + meta.file)).json();
+      const v = validateChart(chart);
+      eq(v.ok, true, meta.file + ' ' + JSON.stringify(v.errors));
+      eq(chart.notes.length, meta.noteCount, meta.file + ' noteCount');
+      n++;
+    }
+  }
+  eq(n, 12);
+});
+
+await record('02 谱面统计：共 1846 个音符，chartStats 与索引一致', async () => {
+  let total = 0;
+  for (const song of index.songs) {
+    for (const meta of song.charts) {
+      const chart = await (await fetch('./' + meta.file)).json();
+      const stats = chartStats(chart);
+      eq(stats.total, meta.noteCount, meta.file);
+      eq(stats.durationMs, meta.durationMs, meta.file);
+      total += stats.total;
+    }
+  }
+  eq(total, 1846);
+});
+
+await record('03 判定窗口边界：45→PERFECT、46→GREAT、90→GREAT、91→GOOD、135→GOOD、136→null', () => {
+  eq(WINDOW.PERFECT, 45); eq(WINDOW.GREAT, 90); eq(WINDOW.GOOD, 135);
+  eq(judgeDelta(45), 'PERFECT'); eq(judgeDelta(-45), 'PERFECT');
+  eq(judgeDelta(46), 'GREAT'); eq(judgeDelta(90), 'GREAT');
+  eq(judgeDelta(91), 'GOOD'); eq(judgeDelta(135), 'GOOD'); eq(judgeDelta(136), null);
+  eq(SCORE.PERFECT, 1000); eq(SCORE.GREAT, 700); eq(SCORE.GOOD, 400); eq(SCORE.MISS, 0);
+});
+
+await record('04 单 tap PERFECT：score 1000 / accuracy 100 / S / allPerfect', () => {
+  const e = new RhythmEngine(mini([tap(1, 1000, 0)]));
+  const hit = e.press(0, 1000);
+  eq(hit.judgement, 'PERFECT');
+  e.advance(3000);
+  const r = e.getResult();
+  eq(r.score, 1000); eq(r.accuracy, 100); eq(r.rank, 'S');
+  eq(r.allPerfect, true); eq(r.fullCombo, true); eq(r.maxCombo, 1); eq(r.completed, true);
+});
+
+await record('05 三档命中：955→PERFECT / 2070→GREAT / 3125→GOOD，score 2100 / 70% / C', () => {
+  const e = new RhythmEngine(mini([tap(1, 1000, 0), tap(2, 2000, 1), tap(3, 3000, 2)]));
+  eq(e.press(0, 955).judgement, 'PERFECT');
+  eq(e.press(1, 2070).judgement, 'GREAT');
+  eq(e.press(2, 3125).judgement, 'GOOD');
+  const r = e.getResult();
+  eq(r.score, 2100); eq(r.accuracy, 70); eq(r.rank, 'C');
+  eq(r.perfect, 1); eq(r.great, 1); eq(r.good, 1); eq(r.miss, 0);
+});
+
+await record('06 超时自动 MISS、连击清零、完成判定', () => {
+  const e = new RhythmEngine(mini([tap(1, 1000, 0), tap(2, 2000, 1)]));
+  eq(e.press(0, 1000).judgement, 'PERFECT');
+  e.advance(2500);
+  const r = e.getResult();
+  eq(r.miss, 1); eq(r.perfect, 1); eq(r.score, 1000); eq(r.accuracy, 50);
+  eq(r.maxCombo, 1); eq(r.completed, true); eq(r.fullCombo, false); eq(r.rank, 'D');
+});
+
+await record('07 长按 advance 到期自动完成（按起手等级结算，满分）', () => {
+  const e = new RhythmEngine(mini([hold(1, 1000, 0, 500)]));
+  const head = e.press(0, 1000);
+  eq(head.hold, true); eq(head.judgement, 'PERFECT');
+  eq(e.counts.PERFECT, 0, 'hold head must not score immediately');
+  e.advance(1500);
+  const r = e.getResult();
+  eq(r.perfect, 1); eq(r.score, 1000); eq(r.completed, true);
+});
+
+await record('08 长按提前松手 → MISS（early-release）', () => {
+  const e = new RhythmEngine(mini([hold(1, 1000, 0, 500)]));
+  e.press(0, 1000);
+  const rel = e.release(0, 1300);
+  eq(rel.judgement, 'MISS'); eq(rel.reason, 'early-release');
+  const r = e.getResult();
+  eq(r.miss, 1); eq(r.perfect, 0); eq(r.score, 0); eq(r.completed, true);
+});
+
+await record('09 长按在 endMs−135 之后松手 → 按起手 holdGrade（GREAT）hold-release 结算', () => {
+  const e = new RhythmEngine(mini([hold(1, 1000, 0, 500)]));
+  e.press(0, 1060);
+  const rel = e.release(0, 1400);
+  eq(rel.judgement, 'GREAT'); eq(rel.reason, 'hold-release');
+  const r = e.getResult();
+  eq(r.great, 1); eq(r.perfect, 0); eq(r.accuracy, 70); eq(r.completed, true);
+});
+
+await record('10 全 PERFECT 重放（opening/hard）：accuracy 100 / maxCombo 128 / rank S', () => {
+  const chart = openingHard;
+  const events = perfectEvents(chart);
+  const r = simulateReplay(chart, events);
+  eq(r.accuracy, 100); eq(r.maxCombo, 128); eq(r.rank, 'S');
+  eq(r.perfect, 128); eq(r.miss, 0); eq(r.fullCombo, true); eq(r.allPerfect, true);
+});
+
+await record('11 one-miss 重放：127 PERFECT / 1 MISS / 99.22% / rank S / maxCombo 127', async () => {
+  const one = await (await fetch('./tests/replays/one-miss.json')).json();
+  const r = simulateReplay(openingHard, one.events);
+  eq(r.miss, 1); eq(r.perfect, 127); eq(r.accuracy, 99.22);
+  eq(r.maxCombo, 127); eq(r.rank, 'S'); eq(r.fullCombo, false); eq(r.completed, true);
+});
+
+await record('12 确定性：同一重放两次 deepEqual，且不修改 chart / events 入参', () => {
+  const events = perfectEvents(openingHard);
+  const beforeChart = JSON.stringify(openingHard);
+  const beforeEvents = JSON.stringify(events);
+  const a = simulateReplay(openingHard, events);
+  const b = simulateReplay(openingHard, events);
+  eq(JSON.stringify(a), JSON.stringify(b));
+  eq(JSON.stringify(openingHard), beforeChart);
+  eq(JSON.stringify(events), beforeEvents);
+});
+
+const total = results.length;
+const passed = total - failed;
+summaryEl.textContent = failed === 0 ? `PASS ${passed}/${total}` : `FAIL ${failed} of ${total}`;
+summaryEl.className = failed === 0 ? 'pass' : 'fail';
+document.title = (failed === 0 ? 'PASS ' : 'FAIL ') + `${passed}/${total} · 灯影节拍 · 浏览器测试`;
+jsonEl.textContent = JSON.stringify({ passed, failed, total, results }, null, 2);
+window.__lanternBeatTests = { passed, failed, total, results, done: true };
+</script>
+
+
+</body></html>

@@ -1,0 +1,11 @@
+dimension_id,dimension,score,max_score,quality_band_threshold_8_met,evidence_ids
+D01,启动与菜单,9,10,met,EV-S1-RUN;EV-S2-RUN;EV-S3-RUN;EV-BROWSER;EV-TASK;EV-RUBRIC
+D02,选曲、倒计时、开局,10,10,met,EV-S1-RUN;EV-S1-SHOTS
+D03,tap 判定与窗口,10,10,met,EV-S1-RUN;EV-NODE;EV-REPLAY;EV-SRC-TEST
+D04,hold 长按,10,10,met,EV-S1-RUN;EV-S2-RUN;EV-NODE
+D05,暂停 / 继续,7,10,partial,EV-S2-RUN;EV-S2-AUDIO;EV-SRC-MAIN;EV-SRC-AUDIO
+D06,重开 / 返回 / 键盘,10,10,met,EV-S2-RUN;EV-S3-RUN;EV-KEYBOARD;EV-POINTER
+D07,计分、准确率、评级、连击,10,10,met,EV-S1-RUN;EV-S2-RUN;EV-S3-RUN;EV-NODE
+D08,结算页信息,10,10,met,EV-S1-RUN;EV-S3-RUN;EV-S3-SHOTS
+D09,最佳记录持久化,10,10,met,EV-S3-RUN;EV-S2-RUN;EV-S1-RUN
+D10,画面、音频、稳定性与来源,8,10,met,EV-S1-RUN;EV-S2-RUN;EV-S2-AUDIO;EV-S3-RUN;EV-VERIFY;EV-A11Y

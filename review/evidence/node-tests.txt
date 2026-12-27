@@ -1,0 +1,159 @@
+Command: node --test "tests/*.test.mjs"
+CWD: snapshot/
+Node: v22.24.0
+Return code: 0
+
+TAP version 13
+# Subtest: 1) 全部 12 张生成谱面通过 validateChart，数量与 index.json 一致
+ok 1 - 1) 全部 12 张生成谱面通过 validateChart，数量与 index.json 一致
+  ---
+  duration_ms: 9.4852
+  type: 'test'
+  ...
+# Subtest: 2) 手写合法谱面通过校验；chartStats 给出 total/taps/holds/maxDensity
+ok 2 - 2) 手写合法谱面通过校验；chartStats 给出 total/taps/holds/maxDensity
+  ---
+  duration_ms: 1.3991
+  type: 'test'
+  ...
+# Subtest: 3) BPM 必须在 [40,240] 内（边界 40/240 合法）
+ok 3 - 3) BPM 必须在 [40,240] 内（边界 40/240 合法）
+  ---
+  duration_ms: 0.2222
+  type: 'test'
+  ...
+# Subtest: 4) 缺 title / 非法 difficulty / 非法 level 均被拒绝并返回稳定错误码
+ok 4 - 4) 缺 title / 非法 difficulty / 非法 level 均被拒绝并返回稳定错误码
+  ---
+  duration_ms: 0.1213
+  type: 'test'
+  ...
+# Subtest: 5) 乱序音符触发 NOTE_ORDER；重复 note id 触发 NOTE_ID
+ok 5 - 5) 乱序音符触发 NOTE_ORDER；重复 note id 触发 NOTE_ID
+  ---
+  duration_ms: 0.0915
+  type: 'test'
+  ...
+# Subtest: 6) 同轨重叠（含长按尾巴）触发 NOTE_OVERLAP
+ok 6 - 6) 同轨重叠（含长按尾巴）触发 NOTE_OVERLAP
+  ---
+  duration_ms: 0.0787
+  type: 'test'
+  ...
+# Subtest: 7) 过短长按 → NOTE_HOLD_DURATION；音符超出 durationMs → NOTE_OUT_OF_RANGE
+ok 7 - 7) 过短长按 → NOTE_HOLD_DURATION；音符超出 durationMs → NOTE_OUT_OF_RANGE
+  ---
+  duration_ms: 0.062
+  type: 'test'
+  ...
+# Subtest: 8) 所有谱面 chartStats 与 index 元数据一致，且 maxDensity ≤ total
+ok 8 - 8) 所有谱面 chartStats 与 index 元数据一致，且 maxDensity ≤ total
+  ---
+  duration_ms: 2.6089
+  type: 'test'
+  ...
+# Subtest: 1) 单 tap 全 PERFECT：score 1000 / accuracy 100 / S / allPerfect
+ok 9 - 1) 单 tap 全 PERFECT：score 1000 / accuracy 100 / S / allPerfect
+  ---
+  duration_ms: 0.9734
+  type: 'test'
+  ...
+# Subtest: 2) 判定窗口边界：-45 PERFECT、+70 GREAT、+125 GOOD、700/400 分
+ok 10 - 2) 判定窗口边界：-45 PERFECT、+70 GREAT、+125 GOOD、700/400 分
+  ---
+  duration_ms: 0.1931
+  type: 'test'
+  ...
+# Subtest: 3) GOOD 窗口外的空拍返回 null，不消耗音符、不断连击；打完后的空拍也被忽略
+ok 11 - 3) GOOD 窗口外的空拍返回 null，不消耗音符、不断连击；打完后的空拍也被忽略
+  ---
+  duration_ms: 0.1211
+  type: 'test'
+  ...
+# Subtest: 4) 超过 GOOD 窗口自动记 MISS；恰好 +135ms 时还未 MISS
+ok 12 - 4) 超过 GOOD 窗口自动记 MISS；恰好 +135ms 时还未 MISS
+  ---
+  duration_ms: 0.1038
+  type: 'test'
+  ...
+# Subtest: 5) 长按提前松手 → MISS（early-release）
+ok 13 - 5) 长按提前松手 → MISS（early-release）
+  ---
+  duration_ms: 0.3913
+  type: 'test'
+  ...
+# Subtest: 6) 长按坚持到 endMs 由 advance 自动按起手等级结算（不必强制 release）
+ok 14 - 6) 长按坚持到 endMs 由 advance 自动按起手等级结算（不必强制 release）
+  ---
+  duration_ms: 0.1175
+  type: 'test'
+  ...
+# Subtest: 7) 在 endMs-135 之后松手：以起手 holdGrade（这里 GREAT）结算
+ok 15 - 7) 在 endMs-135 之后松手：以起手 holdGrade（这里 GREAT）结算
+  ---
+  duration_ms: 0.1339
+  type: 'test'
+  ...
+# Subtest: 8) holding 期间同轨再次 press 被忽略，长按结束后的下一颗仍能 PERFECT
+ok 16 - 8) holding 期间同轨再次 press 被忽略，长按结束后的下一颗仍能 PERFECT
+  ---
+  duration_ms: 0.0957
+  type: 'test'
+  ...
+# Subtest: 9) 同时刻双押（两个轨道）各自判定，连击累计
+ok 17 - 9) 同时刻双押（两个轨道）各自判定，连击累计
+  ---
+  duration_ms: 0.228
+  type: 'test'
+  ...
+# Subtest: 10) 混合判定：score、accuracy 两位小数、rank、maxCombo、fullCombo 正确
+ok 18 - 10) 混合判定：score、accuracy 两位小数、rank、maxCombo、fullCombo 正确
+  ---
+  duration_ms: 0.2631
+  type: 'test'
+  ...
+# Subtest: 11) rankFor 阈值：95 S / 90 A / 80 B / 70 C / 0 D
+ok 19 - 11) rankFor 阈值：95 S / 90 A / 80 B / 70 C / 0 D
+  ---
+  duration_ms: 0.1181
+  type: 'test'
+  ...
+# Subtest: 12) opening-hard：perfectEvents + simulateReplay → 128 PERFECT / 100 / S
+ok 20 - 12) opening-hard：perfectEvents + simulateReplay → 128 PERFECT / 100 / S
+  ---
+  duration_ms: 19.8967
+  type: 'test'
+  ...
+# Subtest: 1) all-perfect 样例：simulateReplay → accuracy 100 / maxCombo 128 / rank S
+ok 21 - 1) all-perfect 样例：simulateReplay → accuracy 100 / maxCombo 128 / rank S
+  ---
+  duration_ms: 15.9432
+  type: 'test'
+  ...
+# Subtest: 2) one-miss 样例：缺第一颗 tap → 127 PERFECT / 1 MISS / accuracy 99.22 / rank S
+ok 22 - 2) one-miss 样例：缺第一颗 tap → 127 PERFECT / 1 MISS / accuracy 99.22 / rank S
+  ---
+  duration_ms: 10.1145
+  type: 'test'
+  ...
+# Subtest: 3) 空事件重放 → 全部 MISS，0 分 / accuracy 0 / rank D
+ok 23 - 3) 空事件重放 → 全部 MISS，0 分 / accuracy 0 / rank D
+  ---
+  duration_ms: 5.5317
+  type: 'test'
+  ...
+# Subtest: 4) 重放是确定性的：两次结果 deepEqual，且不修改 chart/events 入参
+ok 24 - 4) 重放是确定性的：两次结果 deepEqual，且不修改 chart/events 入参
+  ---
+  duration_ms: 11.2563
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 157.8064

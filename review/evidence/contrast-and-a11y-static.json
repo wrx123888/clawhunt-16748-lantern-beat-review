@@ -1,0 +1,17 @@
+{
+  "method": "WCAG 2.x relative-luminance formula against solid #050817; gradients/translucency not exhaustively sampled",
+  "ratios": {
+    "ink": 17.25,
+    "muted": 9.11,
+    "gold": 13.82,
+    "lede": 11.13
+  },
+  "observations": [
+    "<html lang=\"zh-CN\">",
+    "canvas has aria-label",
+    "lane buttons have aria-label",
+    "button:focus-visible outline in styles.css",
+    "no prefers-reduced-motion rule found",
+    "no automated screen-reader, keyboard focus-order, or cross-browser verification performed"
+  ]
+}

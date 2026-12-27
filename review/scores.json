@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "review_id": "16748-lantern-beat-review",
+  "order_id": 16748,
+  "target": "lantern-beat-v1.0",
+  "reviewer": "deepseek-harness (AI automated reviewer; not a human)",
+  "reviewed_at": "2026-12-27T05:17:57.470Z",
+  "version_commit": "397921009b050c4b4baeb53ed27f777c8893f979",
+  "scope": "B3 试玩评审·独立中型项目·专家 #07736 · problem 16748",
+  "scale": {
+    "min": 0,
+    "max": 10,
+    "dimensions": 10,
+    "max_total": 100,
+    "pass_threshold": 80,
+    "redlines": "R-1..R-4: any triggered => fail"
+  },
+  "dimensions": [
+    {
+      "id": "D01",
+      "dimension": "启动与菜单",
+      "score": 9,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S1-RUN",
+        "EV-S2-RUN",
+        "EV-S3-RUN",
+        "EV-BROWSER",
+        "EV-TASK",
+        "EV-RUBRIC"
+      ],
+      "reason": "三张曲卡×四档均在首屏，等级/音符数与索引一致；三场景 page_errors=0。两次 favicon.ico 404 console error 使本项不能取10分档“无console异常”。"
+    },
+    {
+      "id": "D02",
+      "dimension": "选曲、倒计时、开局",
+      "score": 10,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S1-RUN",
+        "EV-S1-SHOTS"
+      ],
+      "reason": "S1 点击 opening/hard 后进入倒计时并开始：02-countdown.png 可见倒计时，03-play-start.png 进 play；started_clock state=play，chart opening-hard，HUD/时钟正常。"
+    },
+    {
+      "id": "D03",
+      "dimension": "tap 判定与窗口",
+      "score": 10,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S1-RUN",
+        "EV-NODE",
+        "EV-REPLAY",
+        "EV-SRC-TEST"
+      ],
+      "reason": "S1 实际延迟 note3/note5 得到 GREAT(delta 75ms)/GOOD(delta 106ms)，漏 note8 得 MISS；空拍未改计数；界面的 PERFECT/GREAT/GOOD/MISS 与数值和期望一致。45/90/135 边界由 Node 24/24 重跑覆盖。"
+    },
+    {
+      "id": "D04",
+      "dimension": "hold 长按",
+      "score": 10,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S1-RUN",
+        "EV-S2-RUN",
+        "EV-NODE"
+      ],
+      "reason": "S1 的 hold 正常结算、只漏一个 tap，得到125P/1G/1good/1miss；S2 全112音符含hold全部PERFECT；原包 Node 四类 hold 边界（自动完成、提前松手MISS、末端release等）24/24重跑通过。"
+    },
+    {
+      "id": "D05",
+      "dimension": "暂停 / 继续",
+      "score": 7,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": false,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S2-RUN",
+        "EV-S2-AUDIO",
+        "EV-SRC-MAIN",
+        "EV-SRC-AUDIO"
+      ],
+      "reason": "S2 确认暂停后 timeMs 冻结在44026（等1.2s仍同值）、遮罩出现、暂停中按键无效、继续后时钟接续。但音频日志显示继续后 BGM 旋律从第0步重新开始（与开局完全同序），代码 main.js:213 调 audio.startMusic，audio.js:77 重置 _step=0；不是原相位接续，属部分未满足。未用鼠标单独点暂停按钮。"
+    },
+    {
+      "id": "D06",
+      "dimension": "重开 / 返回 / 键盘",
+      "score": 10,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S2-RUN",
+        "EV-S3-RUN",
+        "EV-KEYBOARD",
+        "EV-POINTER"
+      ],
+      "reason": "S2 的 R 从结算重开 rain-normal 到倒计时(timeMs=-1)；S3 后两局用 R 重开；Esc 回菜单；另用真实 Enter/Space 验证菜单与结算确认路径（opening-easy→play→Esc→Space→autoComplete→result→Enter→play→Esc→menu）全通过。"
+    },
+    {
+      "id": "D07",
+      "dimension": "计分、准确率、评级、连击",
+      "score": 10,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S1-RUN",
+        "EV-S2-RUN",
+        "EV-S3-RUN",
+        "EV-NODE"
+      ],
+      "reason": "S1 125P1G1good1M →126100分/98.52%/S/maxCombo120，与引擎和DOM一致；S2 满分112000/100/S；S3 all-miss=0/D、one-miss=299000/99.67/S/maxCombo298；24条Node边界测试重跑全过。"
+    },
+    {
+      "id": "D08",
+      "dimension": "结算页信息",
+      "score": 10,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S1-RUN",
+        "EV-S3-RUN",
+        "EV-S3-SHOTS"
+      ],
+      "reason": "S1 结算页完整显示 S/曲名与难度/126,100/98.52%/120/四类计数；非全连时徽标为空符合规则；S3 最佳与新纪录、历史最佳文字与 localStorage 数值一致。"
+    },
+    {
+      "id": "D09",
+      "dimension": "最佳记录持久化",
+      "score": 10,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S3-RUN",
+        "EV-S2-RUN",
+        "EV-S1-RUN"
+      ],
+      "reason": "S3 all-perfect 写 longstreet-expert 300000 at1798348481778，one-miss/all-miss 不回退；刷新页面后菜单显示“最佳 S · 100.00% · 最高连击 300”且 localStorage 仍在。S1与S2亦各自写入且互不覆盖id。"
+    },
+    {
+      "id": "D10",
+      "dimension": "画面、音频、稳定性与来源",
+      "score": 8,
+      "max_score": 10,
+      "threshold_check": {
+        "quality_band_threshold": 8,
+        "met": true,
+        "basis": "rubric band judgement; total pass is governed by overall>=80 and no redline"
+      },
+      "evidence_ids": [
+        "EV-S1-RUN",
+        "EV-S2-RUN",
+        "EV-S2-AUDIO",
+        "EV-S3-RUN",
+        "EV-VERIFY",
+        "EV-A11Y"
+      ],
+      "reason": "三场景1280×800截图可见完整Canvas曲卡/轨道/判定线/HUD/暂停层/结算；原包验真 verify_bundle 49项PASS、外部host=0。audio只做了调度测量、未做人耳听感，审计发现暂停后相位重启与 favicon 404 两问题；故给8而非10。静态对比度计算4色9.11–17.25:1，有lang与aria-label，未做屏幕阅读器/跨浏览器实测。"
+    }
+  ],
+  "total_score": 94,
+  "mean_score": 9.4,
+  "threshold_check": {
+    "score_ge_80": true,
+    "no_redlines": true,
+    "verdict": "PASS",
+    "note": "Overall PASS is defined by rubric total>=80 and no redline; D05 is a partial-quality score (7/10) and leaves a non-blocking bug open. No human audition was performed."
+  },
+  "redline_checks": [
+    {
+      "id": "R-1",
+      "description": "参考工程在所述环境无法打开或一局都无法完成",
+      "triggered": false,
+      "evidence_ids": [
+        "EV-S1-RUN",
+        "EV-S2-RUN",
+        "EV-S3-RUN"
+      ],
+      "note": "三个真实Chrome场景都到result；S1完整打完128音符，S2打完112，S3三局均完赛。"
+    },
+    {
+      "id": "R-2",
+      "description": "判定/分数与 docs/task.md 窗口或公式矛盾且测试有FAIL",
+      "triggered": false,
+      "evidence_ids": [
+        "EV-NODE",
+        "EV-S1-RUN"
+      ],
+      "note": "原包 Node 24/24、browser 12/12、replay3项均全过；实际S1命中边界结果与公式一致。"
+    },
+    {
+      "id": "R-3",
+      "description": "使用外部网络素材/第三方库/侵犯授权或伪造测试或截图",
+      "triggered": false,
+      "evidence_ids": [
+        "EV-VERIFY",
+        "EV-S1-SHOTS",
+        "EV-S2-SHOTS"
+      ],
+      "note": "verify_bundle.py 49项PASS，runtime外链host=0；本轮截图来自真实Chrome且日志与JSON证据同源。"
+    },
+    {
+      "id": "R-4",
+      "description": "长期卡死、白屏、无法回到菜单或修改系统",
+      "triggered": false,
+      "evidence_ids": [
+        "EV-S3-RUN",
+        "EV-KEYBOARD"
+      ],
+      "note": "三场景无pageerror；menu/play/pause/result/reload均可回；未修改系统。console favicon 404不造成卡死。"
+    }
+  ],
+  "strengths": [
+    "真实键盘+三场景完整流程可复现，核心判定/计分一致",
+    "0 page errors，无第三方依赖，游戏可离线运行",
+    "长按/漏击/全PERFECT/全MISS/新纪录/回刷持久化均可测",
+    "公开Rubric和证据链完整，复跑脚本和原始证据已附"
+  ],
+  "limitations": [
+    "未人工听音/手感；只做了AudioContext调度审计",
+    "未做真人触屏/屏幕阅读器/跨浏览器/低端设备测试",
+    "暂停按钮的鼠标点击未单独走一遍（P键盘路径已通）",
+    "可访问性仅做静态对比度和结构观察"
+  ]
+}

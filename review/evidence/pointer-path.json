@@ -1,0 +1,56 @@
+{
+  "ok": true,
+  "summary": "Real mouse pointer press on laneButtons button lane0 registered first tap via pointerdown/pointerup",
+  "chrome": "158.0.8127.108",
+  "viewport": [
+    1280,
+    800
+  ],
+  "url": "http://127.0.0.1:57862/reference/",
+  "before": {
+    "t": 2628,
+    "g": "play"
+  },
+  "after": {
+    "t": 2828,
+    "hist": [
+      {
+        "noteIndex": 0,
+        "noteId": 1,
+        "judgement": "PERFECT",
+        "deltaMs": 9,
+        "reason": "press",
+        "timeMs": 2634
+      }
+    ],
+    "ptr": [
+      {
+        "type": "pointerdown",
+        "lane": "0",
+        "isTrusted": true,
+        "pointerType": "mouse",
+        "timeStamp": 6108.4000000059605
+      },
+      {
+        "type": "pointerup",
+        "lane": "0",
+        "isTrusted": true,
+        "pointerType": "mouse",
+        "timeStamp": 6121.9000000059605
+      }
+    ],
+    "res": null
+  },
+  "console_errors": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "url": "http://127.0.0.1:57862/favicon.ico"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "url": "http://127.0.0.1:57862/favicon.ico"
+    }
+  ]
+}

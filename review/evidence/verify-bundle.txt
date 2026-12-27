@@ -1,0 +1,22 @@
+灯影节拍 · verify_bundle.py
+root: C:\Users\Administrator\Documents\deepseek-harness\default-workspace\douyin-note\lead_deliverables\16748-lantern-beat-review\snapshot
+python: 3.12.10
+
+== 1. 目录与必需文件 ==
+  51 个必需文件 · 1654677 字节(仅 docs/raw 之外)
+
+== 2. 谱面文件与索引 ==
+  12 张谱面 · 1846 音符 · 121 hold
+
+== 3. 外链扫描 / 零依赖 / starter 不泄题 ==
+  扫描 21 个运行时文件；外部 host = 0
+
+== 4. 真实命令输出记录 ==
+  node 24/24 · replay 3 条 · browser 12/12
+
+== 5. SHA-256 清单（docs/file-manifest.sha256） ==
+  67 个文件哈希一致，覆盖全部交付文件
+
+============================================================
+RESULT: PASS — all 49 checks passed
+

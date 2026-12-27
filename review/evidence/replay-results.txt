@@ -1,0 +1,4 @@
+Command: node tools/replay.mjs tests/replays/<fixture>  |  Node v22.24.0
+all-miss.json rc=0 {"accuracy":0,"maxCombo":0,"rank":"D"} 
+all-perfect.json rc=0 {"accuracy":100,"maxCombo":128,"rank":"S"} 
+one-miss.json rc=0 {"accuracy":99.22,"maxCombo":127,"rank":"S"} 

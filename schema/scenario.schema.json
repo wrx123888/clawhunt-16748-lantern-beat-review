@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:16748:scenario.schema.json",
+  "title": "A review scenario run.json (S1/S2/S3 variants)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "version_commit",
+    "started_at",
+    "scenario_id",
+    "chart_file",
+    "chart_id",
+    "chart_sha256",
+    "ended_at",
+    "environment",
+    "checks",
+    "console",
+    "page_errors",
+    "http_errors",
+    "failed_requests"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "version_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "scenario_id": {
+      "enum": [
+        "S1-opening-hard",
+        "S2-rain-normal-pause-restart",
+        "S3-longstreet-expert-persistence"
+      ]
+    },
+    "chart_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "check",
+          "expected",
+          "actual",
+          "pass"
+        ]
+      }
+    },
+    "console": {
+      "type": "array"
+    },
+    "page_errors": {
+      "type": "array"
+    },
+    "http_errors": {
+      "type": "array"
+    },
+    "failed_requests": {
+      "type": "array"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "scenario_id": {
+            "const": "S3-longstreet-expert-persistence"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "runs",
+          "best_after_reload"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scenario_id": {
+            "const": "S2-rain-normal-pause-restart"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "pause",
+          "restart_clock",
+          "audio_log"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "scenario_id": {
+            "const": "S1-opening-hard"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "lastResult",
+          "result_dom"
+        ]
+      }
+    }
+  ]
+}

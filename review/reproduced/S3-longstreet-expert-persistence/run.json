@@ -1,0 +1,6959 @@
+{
+  "schema_version": "1.0",
+  "version_commit": "397921009b050c4b4baeb53ed27f777c8893f979",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "node": "v22.24.0",
+    "browser": "Google Chrome 158.0.8127.108 (headless via Playwright CDP)",
+    "viewport": "1280x800",
+    "server": "http://127.0.0.1:56519 (temporary local static server for the experiment only)",
+    "audio_audibility": "not physically auditioned; AudioContext oscillator scheduling was instrumented"
+  },
+  "started_at": "2026-12-27T05:47:41.408Z",
+  "scenario_id": "S3-longstreet-expert-persistence",
+  "chart_file": "charts/longstreet/expert.json",
+  "chart_id": "longstreet-expert",
+  "chart_sha256": "cc03d618d9177b7eddee7e796f3323fd392cb1424d52d1b335dbde834ce5b6d7",
+  "ended_at": "2026-12-27T05:52:34.222Z",
+  "menu_initial": {
+    "screen": "menu",
+    "title": "灯影节拍 · Lantern Beat",
+    "cards": [
+      {
+        "title": "灯市初上",
+        "best": "尚未挑战 · 选一档难度开始",
+        "buttons": [
+          {
+            "aria": "灯市初上 入门 Lv.2 开始",
+            "chart": "charts/opening/easy.json",
+            "text": "入门\nLv.2 · 64 音符"
+          },
+          {
+            "aria": "灯市初上 中等 Lv.5 开始",
+            "chart": "charts/opening/normal.json",
+            "text": "中等\nLv.5 · 96 音符"
+          },
+          {
+            "aria": "灯市初上 困难 Lv.8 开始",
+            "chart": "charts/opening/hard.json",
+            "text": "困难\nLv.8 · 128 音符"
+          },
+          {
+            "aria": "灯市初上 专家 Lv.11 开始",
+            "chart": "charts/opening/expert.json",
+            "text": "专家\nLv.11 · 176 音符"
+          }
+        ]
+      },
+      {
+        "title": "雨打青瓦",
+        "best": "尚未挑战 · 选一档难度开始",
+        "buttons": [
+          {
+            "aria": "雨打青瓦 入门 Lv.3 开始",
+            "chart": "charts/rain/easy.json",
+            "text": "入门\nLv.3 · 80 音符"
+          },
+          {
+            "aria": "雨打青瓦 中等 Lv.6 开始",
+            "chart": "charts/rain/normal.json",
+            "text": "中等\nLv.6 · 112 音符"
+          },
+          {
+            "aria": "雨打青瓦 困难 Lv.9 开始",
+            "chart": "charts/rain/hard.json",
+            "text": "困难\nLv.9 · 180 音符"
+          },
+          {
+            "aria": "雨打青瓦 专家 Lv.12 开始",
+            "chart": "charts/rain/expert.json",
+            "text": "专家\nLv.12 · 240 音符"
+          }
+        ]
+      },
+      {
+        "title": "长街灯火",
+        "best": "尚未挑战 · 选一档难度开始",
+        "buttons": [
+          {
+            "aria": "长街灯火 入门 Lv.4 开始",
+            "chart": "charts/longstreet/easy.json",
+            "text": "入门\nLv.4 · 96 音符"
+          },
+          {
+            "aria": "长街灯火 中等 Lv.7 开始",
+            "chart": "charts/longstreet/normal.json",
+            "text": "中等\nLv.7 · 150 音符"
+          },
+          {
+            "aria": "长街灯火 困难 Lv.10 开始",
+            "chart": "charts/longstreet/hard.json",
+            "text": "困难\nLv.10 · 224 音符"
+          },
+          {
+            "aria": "长街灯火 专家 Lv.13 开始",
+            "chart": "charts/longstreet/expert.json",
+            "text": "专家\nLv.13 · 300 音符"
+          }
+        ]
+      }
+    ],
+    "buttonCount": 12,
+    "best": null
+  },
+  "runs": [
+    {
+      "run_name": "all-perfect",
+      "lastResult": {
+        "totalNotes": 300,
+        "judged": 300,
+        "perfect": 300,
+        "great": 0,
+        "good": 0,
+        "miss": 0,
+        "score": 300000,
+        "maxCombo": 300,
+        "accuracy": 100,
+        "rank": "S",
+        "fullCombo": true,
+        "allPerfect": true,
+        "completed": true
+      },
+      "history_summary": {
+        "judged": 300,
+        "PERFECT": 300,
+        "GREAT": 0,
+        "GOOD": 0,
+        "MISS": 0,
+        "maxCombo": 300,
+        "deltas": [
+          {
+            "noteId": 1,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 2107
+          },
+          {
+            "noteId": 3,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 2510
+          },
+          {
+            "noteId": 2,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "hold-complete",
+            "timeMs": 2602
+          },
+          {
+            "noteId": 4,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 2604
+          },
+          {
+            "noteId": 5,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 2710
+          },
+          {
+            "noteId": 6,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 3406
+          },
+          {
+            "noteId": 7,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 3407
+          },
+          {
+            "noteId": 8,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 3609
+          },
+          {
+            "noteId": 9,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 4201
+          },
+          {
+            "noteId": 10,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 4700
+          },
+          {
+            "noteId": 12,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 4901
+          },
+          {
+            "noteId": 11,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "hold-release",
+            "timeMs": 5090
+          },
+          {
+            "noteId": 13,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 5402
+          },
+          {
+            "noteId": 14,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 5511
+          },
+          {
+            "noteId": 15,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 5512
+          },
+          {
+            "noteId": 16,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 6007
+          },
+          {
+            "noteId": 17,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 6209
+          },
+          {
+            "noteId": 18,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 6610
+          },
+          {
+            "noteId": 19,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 7410
+          },
+          {
+            "noteId": 20,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 7504
+          },
+          {
+            "noteId": 21,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 7612
+          },
+          {
+            "noteId": 22,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 8004
+          },
+          {
+            "noteId": 23,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 8502
+          },
+          {
+            "noteId": 24,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 8705
+          },
+          {
+            "noteId": 25,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 8706
+          },
+          {
+            "noteId": 26,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 8908
+          },
+          {
+            "noteId": 27,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 9110
+          },
+          {
+            "noteId": 28,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 9203
+          },
+          {
+            "noteId": 29,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 9512
+          },
+          {
+            "noteId": 30,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 9607
+          },
+          {
+            "noteId": 31,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 10000
+          },
+          {
+            "noteId": 32,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 10109
+          },
+          {
+            "noteId": 33,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 10201
+          },
+          {
+            "noteId": 34,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 11002
+          },
+          {
+            "noteId": 35,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 11110
+          },
+          {
+            "noteId": 36,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 11203
+          },
+          {
+            "noteId": 37,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 11311
+          },
+          {
+            "noteId": 38,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 11512
+          },
+          {
+            "noteId": 39,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 12305
+          },
+          {
+            "noteId": 40,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 12709
+          },
+          {
+            "noteId": 41,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 13003
+          },
+          {
+            "noteId": 42,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 13005
+          },
+          {
+            "noteId": 43,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 13409
+          },
+          {
+            "noteId": 44,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 13811
+          },
+          {
+            "noteId": 45,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 14106
+          },
+          {
+            "noteId": 46,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 14400
+          },
+          {
+            "noteId": 47,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 14510
+          },
+          {
+            "noteId": 48,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 14512
+          },
+          {
+            "noteId": 49,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 14802
+          },
+          {
+            "noteId": 50,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 15909
+          },
+          {
+            "noteId": 51,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 16003
+          },
+          {
+            "noteId": 52,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 16113
+          },
+          {
+            "noteId": 53,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 16406
+          },
+          {
+            "noteId": 54,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 16701
+          },
+          {
+            "noteId": 55,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 16810
+          },
+          {
+            "noteId": 56,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 17012
+          },
+          {
+            "noteId": 57,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 17200
+          },
+          {
+            "noteId": 58,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 17513
+          },
+          {
+            "noteId": 59,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 17713
+          },
+          {
+            "noteId": 60,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 17805
+          },
+          {
+            "noteId": 61,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 17900
+          },
+          {
+            "noteId": 62,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 18305
+          },
+          {
+            "noteId": 63,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 18505
+          },
+          {
+            "noteId": 64,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 18709
+          },
+          {
+            "noteId": 65,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 18711
+          },
+          {
+            "noteId": 66,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 18910
+          },
+          {
+            "noteId": 67,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 19004
+          },
+          {
+            "noteId": 68,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 19300
+          },
+          {
+            "noteId": 69,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 19502
+          },
+          {
+            "noteId": 70,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 19705
+          },
+          {
+            "noteId": 71,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 19909
+          },
+          {
+            "noteId": 72,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 20311
+          },
+          {
+            "noteId": 73,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 21215
+          },
+          {
+            "noteId": 74,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 21510
+          },
+          {
+            "noteId": 75,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 21911
+          },
+          {
+            "noteId": 76,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 22113
+          },
+          {
+            "noteId": 77,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 22615
+          },
+          {
+            "noteId": 79,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 23501
+          },
+          {
+            "noteId": 80,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 23610
+          },
+          {
+            "noteId": 78,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "hold-release",
+            "timeMs": 23798
+          },
+          {
+            "noteId": 81,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 23906
+          },
+          {
+            "noteId": 82,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 24109
+          },
+          {
+            "noteId": 83,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 24700
+          },
+          {
+            "noteId": 84,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 24806
+          },
+          {
+            "noteId": 85,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 25414
+          },
+          {
+            "noteId": 86,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 25508
+          },
+          {
+            "noteId": 87,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 25710
+          },
+          {
+            "noteId": 89,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 26800
+          },
+          {
+            "noteId": 90,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 26909
+          },
+          {
+            "noteId": 91,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 27001
+          },
+          {
+            "noteId": 92,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 27002
+          },
+          {
+            "noteId": 88,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "hold-release",
+            "timeMs": 27095
+          },
+          {
+            "noteId": 93,
+            "judgement": "PERFECT",
+            "deltaMs": -4,
+            "reason": "press",
+            "timeMs": 27096
+          },
+          {
+            "noteId": 94,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 27406
+          },
+          {
+            "noteId": 95,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 27610
+          },
+          {
+            "noteId": 96,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 28509
+          },
+          {
+            "noteId": 97,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 28805
+          },
+          {
+            "noteId": 98,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 29113
+          },
+          {
+            "noteId": 99,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 29205
+          },
+          {
+            "noteId": 100,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 29610
+          },
+          {
+            "noteId": 101,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 29704
+          },
+          {
+            "noteId": 102,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 30402
+          },
+          {
+            "noteId": 103,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 30511
+          },
+          {
+            "noteId": 104,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 30605
+          },
+          {
+            "noteId": 105,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 30606
+          },
+          {
+            "noteId": 106,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 31101
+          },
+          {
+            "noteId": 107,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 31600
+          },
+          {
+            "noteId": 108,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 33209
+          },
+          {
+            "noteId": 109,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 33411
+          },
+          {
+            "noteId": 110,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 34312
+          },
+          {
+            "noteId": 111,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 34404
+          },
+          {
+            "noteId": 112,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 34512
+          },
+          {
+            "noteId": 113,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 34605
+          },
+          {
+            "noteId": 114,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 35105
+          },
+          {
+            "noteId": 115,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 35308
+          },
+          {
+            "noteId": 116,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 35713
+          },
+          {
+            "noteId": 117,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 36706
+          },
+          {
+            "noteId": 118,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 36800
+          },
+          {
+            "noteId": 119,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 37110
+          },
+          {
+            "noteId": 120,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 37906
+          },
+          {
+            "noteId": 121,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 38512
+          },
+          {
+            "noteId": 122,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 38514
+          },
+          {
+            "noteId": 123,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 38808
+          },
+          {
+            "noteId": 124,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 38810
+          },
+          {
+            "noteId": 125,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 39010
+          },
+          {
+            "noteId": 126,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 40005
+          },
+          {
+            "noteId": 127,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 40210
+          },
+          {
+            "noteId": 129,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 40410
+          },
+          {
+            "noteId": 128,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "hold-release",
+            "timeMs": 40690
+          },
+          {
+            "noteId": 130,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 40800
+          },
+          {
+            "noteId": 132,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 41300
+          },
+          {
+            "noteId": 131,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "hold-release",
+            "timeMs": 41595
+          },
+          {
+            "noteId": 133,
+            "judgement": "PERFECT",
+            "deltaMs": -3,
+            "reason": "press",
+            "timeMs": 41597
+          },
+          {
+            "noteId": 134,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 42004
+          },
+          {
+            "noteId": 135,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 42314
+          },
+          {
+            "noteId": 136,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "hold-release",
+            "timeMs": 42890
+          },
+          {
+            "noteId": 137,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 42906
+          },
+          {
+            "noteId": 138,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 43301
+          },
+          {
+            "noteId": 139,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 43708
+          },
+          {
+            "noteId": 140,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 43800
+          },
+          {
+            "noteId": 141,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 43801
+          },
+          {
+            "noteId": 142,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 44111
+          },
+          {
+            "noteId": 143,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 44608
+          },
+          {
+            "noteId": 144,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 44811
+          },
+          {
+            "noteId": 145,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 44905
+          },
+          {
+            "noteId": 146,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 45200
+          },
+          {
+            "noteId": 147,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 45605
+          },
+          {
+            "noteId": 148,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 45715
+          },
+          {
+            "noteId": 149,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 45900
+          },
+          {
+            "noteId": 150,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 46910
+          },
+          {
+            "noteId": 151,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 47113
+          },
+          {
+            "noteId": 152,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 47410
+          },
+          {
+            "noteId": 153,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 47611
+          },
+          {
+            "noteId": 154,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 47909
+          },
+          {
+            "noteId": 155,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 48500
+          },
+          {
+            "noteId": 156,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 48812
+          },
+          {
+            "noteId": 157,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 50010
+          },
+          {
+            "noteId": 158,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 50104
+          },
+          {
+            "noteId": 159,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 50802
+          },
+          {
+            "noteId": 160,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 50910
+          },
+          {
+            "noteId": 161,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "hold-complete",
+            "timeMs": 52003
+          },
+          {
+            "noteId": 162,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 52406
+          },
+          {
+            "noteId": 163,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 52608
+          },
+          {
+            "noteId": 164,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 52610
+          },
+          {
+            "noteId": 165,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 53413
+          },
+          {
+            "noteId": 166,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 53712
+          },
+          {
+            "noteId": 167,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 54411
+          },
+          {
+            "noteId": 168,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 54412
+          },
+          {
+            "noteId": 169,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 54908
+          },
+          {
+            "noteId": 170,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 55001
+          },
+          {
+            "noteId": 171,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 55002
+          },
+          {
+            "noteId": 172,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 55711
+          },
+          {
+            "noteId": 173,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 56102
+          },
+          {
+            "noteId": 174,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 56302
+          },
+          {
+            "noteId": 175,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 56501
+          },
+          {
+            "noteId": 176,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 56815
+          },
+          {
+            "noteId": 177,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 57300
+          },
+          {
+            "noteId": 178,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 57410
+          },
+          {
+            "noteId": 179,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 57612
+          },
+          {
+            "noteId": 180,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 57906
+          },
+          {
+            "noteId": 181,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 57908
+          },
+          {
+            "noteId": 182,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 58401
+          },
+          {
+            "noteId": 183,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 58402
+          },
+          {
+            "noteId": 184,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 58906
+          },
+          {
+            "noteId": 185,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 59110
+          },
+          {
+            "noteId": 186,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 59111
+          },
+          {
+            "noteId": 187,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 60012
+          },
+          {
+            "noteId": 188,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 60510
+          },
+          {
+            "noteId": 189,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 60804
+          },
+          {
+            "noteId": 190,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 61006
+          },
+          {
+            "noteId": 191,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 61303
+          },
+          {
+            "noteId": 193,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "hold-release",
+            "timeMs": 62191
+          },
+          {
+            "noteId": 194,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 62207
+          },
+          {
+            "noteId": 195,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 62301
+          },
+          {
+            "noteId": 192,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "hold-complete",
+            "timeMs": 62501
+          },
+          {
+            "noteId": 196,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 62612
+          },
+          {
+            "noteId": 198,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 63409
+          },
+          {
+            "noteId": 197,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "hold-complete",
+            "timeMs": 63703
+          },
+          {
+            "noteId": 199,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 63705
+          },
+          {
+            "noteId": 200,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 64015
+          },
+          {
+            "noteId": 201,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 65106
+          },
+          {
+            "noteId": 202,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 65406
+          },
+          {
+            "noteId": 203,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 65500
+          },
+          {
+            "noteId": 204,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 66611
+          },
+          {
+            "noteId": 205,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 66814
+          },
+          {
+            "noteId": 206,
+            "judgement": "PERFECT",
+            "deltaMs": 16,
+            "reason": "press",
+            "timeMs": 66816
+          },
+          {
+            "noteId": 207,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 67205
+          },
+          {
+            "noteId": 208,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 67407
+          },
+          {
+            "noteId": 209,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 67906
+          },
+          {
+            "noteId": 210,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 68112
+          },
+          {
+            "noteId": 211,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 68501
+          },
+          {
+            "noteId": 212,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 68705
+          },
+          {
+            "noteId": 213,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 68906
+          },
+          {
+            "noteId": 214,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 68908
+          },
+          {
+            "noteId": 215,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 69502
+          },
+          {
+            "noteId": 216,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "hold-complete",
+            "timeMs": 70403
+          },
+          {
+            "noteId": 217,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 70901
+          },
+          {
+            "noteId": 218,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 71604
+          },
+          {
+            "noteId": 219,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 71712
+          },
+          {
+            "noteId": 220,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 71900
+          },
+          {
+            "noteId": 221,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 72008
+          },
+          {
+            "noteId": 222,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 72301
+          },
+          {
+            "noteId": 223,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 72504
+          },
+          {
+            "noteId": 224,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 72708
+          },
+          {
+            "noteId": 225,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "hold-release",
+            "timeMs": 73096
+          },
+          {
+            "noteId": 226,
+            "judgement": "PERFECT",
+            "deltaMs": -3,
+            "reason": "press",
+            "timeMs": 73097
+          },
+          {
+            "noteId": 227,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 73205
+          },
+          {
+            "noteId": 229,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 73705
+          },
+          {
+            "noteId": 228,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "hold-complete",
+            "timeMs": 74002
+          },
+          {
+            "noteId": 230,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 74003
+          },
+          {
+            "noteId": 231,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 74112
+          },
+          {
+            "noteId": 232,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 74512
+          },
+          {
+            "noteId": 233,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 74608
+          },
+          {
+            "noteId": 234,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 74700
+          },
+          {
+            "noteId": 235,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 75201
+          },
+          {
+            "noteId": 236,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 76103
+          },
+          {
+            "noteId": 237,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 76105
+          },
+          {
+            "noteId": 238,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 76305
+          },
+          {
+            "noteId": 240,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 76707
+          },
+          {
+            "noteId": 239,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "hold-release",
+            "timeMs": 76895
+          },
+          {
+            "noteId": 241,
+            "judgement": "PERFECT",
+            "deltaMs": -4,
+            "reason": "press",
+            "timeMs": 76896
+          },
+          {
+            "noteId": 242,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 77706
+          },
+          {
+            "noteId": 243,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "hold-release",
+            "timeMs": 78098
+          },
+          {
+            "noteId": 244,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 78501
+          },
+          {
+            "noteId": 245,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 78611
+          },
+          {
+            "noteId": 246,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 78815
+          },
+          {
+            "noteId": 247,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 78905
+          },
+          {
+            "noteId": 248,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 79512
+          },
+          {
+            "noteId": 249,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 79807
+          },
+          {
+            "noteId": 252,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 80211
+          },
+          {
+            "noteId": 250,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "hold-complete",
+            "timeMs": 80503
+          },
+          {
+            "noteId": 251,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "hold-release",
+            "timeMs": 80599
+          },
+          {
+            "noteId": 253,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 80909
+          },
+          {
+            "noteId": 254,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 81111
+          },
+          {
+            "noteId": 255,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 81315
+          },
+          {
+            "noteId": 256,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 81501
+          },
+          {
+            "noteId": 258,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 81611
+          },
+          {
+            "noteId": 259,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 81906
+          },
+          {
+            "noteId": 257,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "hold-complete",
+            "timeMs": 82000
+          },
+          {
+            "noteId": 260,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 82108
+          },
+          {
+            "noteId": 261,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 82202
+          },
+          {
+            "noteId": 262,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 82311
+          },
+          {
+            "noteId": 263,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 82512
+          },
+          {
+            "noteId": 264,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 82807
+          },
+          {
+            "noteId": 265,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 83508
+          },
+          {
+            "noteId": 266,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 83600
+          },
+          {
+            "noteId": 267,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 83710
+          },
+          {
+            "noteId": 268,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 84007
+          },
+          {
+            "noteId": 269,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 84611
+          },
+          {
+            "noteId": 270,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 84908
+          },
+          {
+            "noteId": 271,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 85002
+          },
+          {
+            "noteId": 272,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 85408
+          },
+          {
+            "noteId": 273,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 85501
+          },
+          {
+            "noteId": 274,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 85813
+          },
+          {
+            "noteId": 275,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 86106
+          },
+          {
+            "noteId": 276,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 86510
+          },
+          {
+            "noteId": 277,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 86605
+          },
+          {
+            "noteId": 278,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 86806
+          },
+          {
+            "noteId": 279,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 87211
+          },
+          {
+            "noteId": 280,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 87712
+          },
+          {
+            "noteId": 281,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 88006
+          },
+          {
+            "noteId": 282,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 88115
+          },
+          {
+            "noteId": 283,
+            "judgement": "PERFECT",
+            "deltaMs": 16,
+            "reason": "press",
+            "timeMs": 88116
+          },
+          {
+            "noteId": 284,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 89608
+          },
+          {
+            "noteId": 285,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 89811
+          },
+          {
+            "noteId": 286,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 89905
+          },
+          {
+            "noteId": 287,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 90015
+          },
+          {
+            "noteId": 288,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 90309
+          },
+          {
+            "noteId": 289,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 90401
+          },
+          {
+            "noteId": 290,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 90806
+          },
+          {
+            "noteId": 291,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 91100
+          },
+          {
+            "noteId": 292,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 91302
+          },
+          {
+            "noteId": 293,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 91412
+          },
+          {
+            "noteId": 294,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 91507
+          },
+          {
+            "noteId": 295,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 91910
+          },
+          {
+            "noteId": 296,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 92705
+          },
+          {
+            "noteId": 297,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 93200
+          },
+          {
+            "noteId": 298,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "hold-release",
+            "timeMs": 93991
+          },
+          {
+            "noteId": 299,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 94007
+          },
+          {
+            "noteId": 300,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 94101
+          }
+        ]
+      },
+      "result_dom": {
+        "rank": "S",
+        "score": "300,000",
+        "accuracy": "100.00%",
+        "combo": "300",
+        "perfect": "300",
+        "great": "0",
+        "good": "0",
+        "miss": "0",
+        "badge": "ALL PERFECT",
+        "best": "✦ 新纪录 · 最佳 S · 100.00% · 最高连击 300",
+        "title": "结算 · 长街灯火 — 灯影节拍",
+        "resultVisible": true
+      },
+      "best": "{\"longstreet-expert\":{\"score\":300000,\"accuracy\":100,\"maxCombo\":300,\"rank\":\"S\",\"fullCombo\":true,\"at\":1798350558551}}",
+      "expected": {
+        "totalNotes": 300,
+        "perfect": 300,
+        "great": 0,
+        "good": 0,
+        "miss": 0,
+        "score": 300000,
+        "accuracy": 100.0,
+        "maxCombo": 300,
+        "rank": "S"
+      },
+      "checks": [
+        {
+          "check": "result.totalNotes",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        },
+        {
+          "check": "result.perfect",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        },
+        {
+          "check": "result.great",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.good",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.miss",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.score",
+          "expected": 300000,
+          "actual": 300000,
+          "pass": true
+        },
+        {
+          "check": "result.accuracy",
+          "expected": 100.0,
+          "actual": 100,
+          "pass": true
+        },
+        {
+          "check": "result.maxCombo",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        },
+        {
+          "check": "result.rank",
+          "expected": "S",
+          "actual": "S",
+          "pass": true
+        },
+        {
+          "check": "history.perfect",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        },
+        {
+          "check": "history.great",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "history.good",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "history.miss",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "history.maxCombo",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        }
+      ],
+      "final_state": "result",
+      "captured_at": "2026-12-27T05:49:18.753Z"
+    },
+    {
+      "run_name": "one-miss",
+      "lastResult": {
+        "totalNotes": 300,
+        "judged": 300,
+        "perfect": 299,
+        "great": 0,
+        "good": 0,
+        "miss": 1,
+        "score": 299000,
+        "maxCombo": 298,
+        "accuracy": 99.67,
+        "rank": "S",
+        "fullCombo": false,
+        "allPerfect": false,
+        "completed": true
+      },
+      "history_summary": {
+        "judged": 300,
+        "PERFECT": 299,
+        "GREAT": 0,
+        "GOOD": 0,
+        "MISS": 1,
+        "maxCombo": 298,
+        "deltas": [
+          {
+            "noteId": 1,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 2108
+          },
+          {
+            "noteId": 2,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 2337
+          },
+          {
+            "noteId": 3,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 2512
+          },
+          {
+            "noteId": 4,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 2606
+          },
+          {
+            "noteId": 5,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 2700
+          },
+          {
+            "noteId": 6,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 3401
+          },
+          {
+            "noteId": 7,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 3402
+          },
+          {
+            "noteId": 8,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 3605
+          },
+          {
+            "noteId": 9,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 4212
+          },
+          {
+            "noteId": 10,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 4709
+          },
+          {
+            "noteId": 12,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 4910
+          },
+          {
+            "noteId": 11,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "hold-release",
+            "timeMs": 5095
+          },
+          {
+            "noteId": 13,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 5401
+          },
+          {
+            "noteId": 14,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 5510
+          },
+          {
+            "noteId": 15,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 5511
+          },
+          {
+            "noteId": 16,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 6007
+          },
+          {
+            "noteId": 17,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 6211
+          },
+          {
+            "noteId": 18,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 6600
+          },
+          {
+            "noteId": 19,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 7407
+          },
+          {
+            "noteId": 20,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 7500
+          },
+          {
+            "noteId": 21,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 7610
+          },
+          {
+            "noteId": 22,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 8004
+          },
+          {
+            "noteId": 23,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 8511
+          },
+          {
+            "noteId": 24,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 8700
+          },
+          {
+            "noteId": 25,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 8701
+          },
+          {
+            "noteId": 26,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 8901
+          },
+          {
+            "noteId": 27,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 9105
+          },
+          {
+            "noteId": 28,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 9212
+          },
+          {
+            "noteId": 29,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 9510
+          },
+          {
+            "noteId": 30,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 9605
+          },
+          {
+            "noteId": 31,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 10010
+          },
+          {
+            "noteId": 32,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 10105
+          },
+          {
+            "noteId": 33,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 10214
+          },
+          {
+            "noteId": 34,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 11012
+          },
+          {
+            "noteId": 35,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 11105
+          },
+          {
+            "noteId": 36,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 11214
+          },
+          {
+            "noteId": 37,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 11307
+          },
+          {
+            "noteId": 38,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 11510
+          },
+          {
+            "noteId": 39,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 12305
+          },
+          {
+            "noteId": 40,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 12714
+          },
+          {
+            "noteId": 41,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 13011
+          },
+          {
+            "noteId": 42,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 13012
+          },
+          {
+            "noteId": 43,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 13413
+          },
+          {
+            "noteId": 44,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 13805
+          },
+          {
+            "noteId": 45,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 14100
+          },
+          {
+            "noteId": 46,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 14400
+          },
+          {
+            "noteId": 47,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 14507
+          },
+          {
+            "noteId": 48,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 14509
+          },
+          {
+            "noteId": 49,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 14803
+          },
+          {
+            "noteId": 50,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 15907
+          },
+          {
+            "noteId": 51,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 16000
+          },
+          {
+            "noteId": 52,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 16110
+          },
+          {
+            "noteId": 53,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 16405
+          },
+          {
+            "noteId": 54,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 16705
+          },
+          {
+            "noteId": 55,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 16814
+          },
+          {
+            "noteId": 56,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 17001
+          },
+          {
+            "noteId": 57,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 17200
+          },
+          {
+            "noteId": 58,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 17500
+          },
+          {
+            "noteId": 59,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 17705
+          },
+          {
+            "noteId": 60,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 17814
+          },
+          {
+            "noteId": 61,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 17906
+          },
+          {
+            "noteId": 62,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 18314
+          },
+          {
+            "noteId": 63,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 18500
+          },
+          {
+            "noteId": 64,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 18700
+          },
+          {
+            "noteId": 65,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 18701
+          },
+          {
+            "noteId": 66,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 18905
+          },
+          {
+            "noteId": 67,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 19000
+          },
+          {
+            "noteId": 68,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 19310
+          },
+          {
+            "noteId": 69,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 19514
+          },
+          {
+            "noteId": 70,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 19700
+          },
+          {
+            "noteId": 71,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 19905
+          },
+          {
+            "noteId": 72,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 20310
+          },
+          {
+            "noteId": 73,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 21203
+          },
+          {
+            "noteId": 74,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 21514
+          },
+          {
+            "noteId": 75,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 21914
+          },
+          {
+            "noteId": 76,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 22100
+          },
+          {
+            "noteId": 77,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 22612
+          },
+          {
+            "noteId": 79,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 23500
+          },
+          {
+            "noteId": 80,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 23612
+          },
+          {
+            "noteId": 78,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "hold-complete",
+            "timeMs": 23801
+          },
+          {
+            "noteId": 81,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 23910
+          },
+          {
+            "noteId": 82,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 24100
+          },
+          {
+            "noteId": 83,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 24706
+          },
+          {
+            "noteId": 84,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 24800
+          },
+          {
+            "noteId": 85,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 25403
+          },
+          {
+            "noteId": 86,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 25510
+          },
+          {
+            "noteId": 87,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 25710
+          },
+          {
+            "noteId": 89,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 26806
+          },
+          {
+            "noteId": 90,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 26900
+          },
+          {
+            "noteId": 91,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 27009
+          },
+          {
+            "noteId": 92,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 27011
+          },
+          {
+            "noteId": 88,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "hold-complete",
+            "timeMs": 27101
+          },
+          {
+            "noteId": 93,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 27103
+          },
+          {
+            "noteId": 94,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 27414
+          },
+          {
+            "noteId": 95,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 27602
+          },
+          {
+            "noteId": 96,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 28507
+          },
+          {
+            "noteId": 97,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 28800
+          },
+          {
+            "noteId": 98,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 29112
+          },
+          {
+            "noteId": 99,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 29205
+          },
+          {
+            "noteId": 100,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 29610
+          },
+          {
+            "noteId": 101,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 29704
+          },
+          {
+            "noteId": 102,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 30405
+          },
+          {
+            "noteId": 103,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 30514
+          },
+          {
+            "noteId": 104,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 30605
+          },
+          {
+            "noteId": 105,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 30606
+          },
+          {
+            "noteId": 106,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 31102
+          },
+          {
+            "noteId": 107,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 31609
+          },
+          {
+            "noteId": 108,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 33210
+          },
+          {
+            "noteId": 109,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 33413
+          },
+          {
+            "noteId": 110,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 34304
+          },
+          {
+            "noteId": 111,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 34414
+          },
+          {
+            "noteId": 112,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 34507
+          },
+          {
+            "noteId": 113,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 34601
+          },
+          {
+            "noteId": 114,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 35112
+          },
+          {
+            "noteId": 115,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 35315
+          },
+          {
+            "noteId": 116,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 35705
+          },
+          {
+            "noteId": 117,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 36702
+          },
+          {
+            "noteId": 118,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 36811
+          },
+          {
+            "noteId": 119,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 37104
+          },
+          {
+            "noteId": 120,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 37900
+          },
+          {
+            "noteId": 121,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 38507
+          },
+          {
+            "noteId": 122,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 38509
+          },
+          {
+            "noteId": 123,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 38802
+          },
+          {
+            "noteId": 124,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 38805
+          },
+          {
+            "noteId": 125,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 39006
+          },
+          {
+            "noteId": 126,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 40000
+          },
+          {
+            "noteId": 127,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 40205
+          },
+          {
+            "noteId": 129,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 40407
+          },
+          {
+            "noteId": 128,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "hold-complete",
+            "timeMs": 40702
+          },
+          {
+            "noteId": 130,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 40810
+          },
+          {
+            "noteId": 132,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 41310
+          },
+          {
+            "noteId": 131,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "hold-complete",
+            "timeMs": 41600
+          },
+          {
+            "noteId": 133,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 41602
+          },
+          {
+            "noteId": 134,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 42001
+          },
+          {
+            "noteId": 135,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 42310
+          },
+          {
+            "noteId": 136,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "hold-release",
+            "timeMs": 42889
+          },
+          {
+            "noteId": 137,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 42905
+          },
+          {
+            "noteId": 138,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 43305
+          },
+          {
+            "noteId": 139,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 43709
+          },
+          {
+            "noteId": 140,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 43801
+          },
+          {
+            "noteId": 141,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 43802
+          },
+          {
+            "noteId": 142,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 44111
+          },
+          {
+            "noteId": 143,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 44610
+          },
+          {
+            "noteId": 144,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 44808
+          },
+          {
+            "noteId": 145,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 44900
+          },
+          {
+            "noteId": 146,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 45208
+          },
+          {
+            "noteId": 147,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 45610
+          },
+          {
+            "noteId": 148,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 45704
+          },
+          {
+            "noteId": 149,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 45907
+          },
+          {
+            "noteId": 150,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 46905
+          },
+          {
+            "noteId": 151,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 47105
+          },
+          {
+            "noteId": 152,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 47400
+          },
+          {
+            "noteId": 153,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 47604
+          },
+          {
+            "noteId": 154,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 47900
+          },
+          {
+            "noteId": 155,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 48508
+          },
+          {
+            "noteId": 156,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 48805
+          },
+          {
+            "noteId": 157,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 50015
+          },
+          {
+            "noteId": 158,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 50110
+          },
+          {
+            "noteId": 159,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 50810
+          },
+          {
+            "noteId": 160,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 50906
+          },
+          {
+            "noteId": 161,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "hold-release",
+            "timeMs": 51994
+          },
+          {
+            "noteId": 162,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 52412
+          },
+          {
+            "noteId": 163,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 52600
+          },
+          {
+            "noteId": 164,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 52602
+          },
+          {
+            "noteId": 165,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 53406
+          },
+          {
+            "noteId": 166,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 53705
+          },
+          {
+            "noteId": 167,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 54401
+          },
+          {
+            "noteId": 168,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 54402
+          },
+          {
+            "noteId": 169,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 54905
+          },
+          {
+            "noteId": 170,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 55012
+          },
+          {
+            "noteId": 171,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 55014
+          },
+          {
+            "noteId": 172,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 55714
+          },
+          {
+            "noteId": 173,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 56100
+          },
+          {
+            "noteId": 174,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 56301
+          },
+          {
+            "noteId": 175,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 56504
+          },
+          {
+            "noteId": 176,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 56800
+          },
+          {
+            "noteId": 177,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 57313
+          },
+          {
+            "noteId": 178,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 57407
+          },
+          {
+            "noteId": 179,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 57609
+          },
+          {
+            "noteId": 180,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 57905
+          },
+          {
+            "noteId": 181,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 57906
+          },
+          {
+            "noteId": 182,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 58406
+          },
+          {
+            "noteId": 183,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 58408
+          },
+          {
+            "noteId": 184,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 58904
+          },
+          {
+            "noteId": 185,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 59105
+          },
+          {
+            "noteId": 186,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 59106
+          },
+          {
+            "noteId": 187,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 60006
+          },
+          {
+            "noteId": 188,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 60506
+          },
+          {
+            "noteId": 189,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 60802
+          },
+          {
+            "noteId": 190,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 61002
+          },
+          {
+            "noteId": 191,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 61310
+          },
+          {
+            "noteId": 193,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "hold-release",
+            "timeMs": 62197
+          },
+          {
+            "noteId": 194,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 62200
+          },
+          {
+            "noteId": 195,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 62305
+          },
+          {
+            "noteId": 192,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "hold-release",
+            "timeMs": 62491
+          },
+          {
+            "noteId": 196,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 62602
+          },
+          {
+            "noteId": 198,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 63410
+          },
+          {
+            "noteId": 197,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "hold-release",
+            "timeMs": 63691
+          },
+          {
+            "noteId": 199,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 63707
+          },
+          {
+            "noteId": 200,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 64003
+          },
+          {
+            "noteId": 201,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 65110
+          },
+          {
+            "noteId": 202,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 65407
+          },
+          {
+            "noteId": 203,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 65502
+          },
+          {
+            "noteId": 204,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 66609
+          },
+          {
+            "noteId": 205,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 66810
+          },
+          {
+            "noteId": 206,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 66812
+          },
+          {
+            "noteId": 207,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 67211
+          },
+          {
+            "noteId": 208,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 67415
+          },
+          {
+            "noteId": 209,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 67914
+          },
+          {
+            "noteId": 210,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 68102
+          },
+          {
+            "noteId": 211,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 68506
+          },
+          {
+            "noteId": 212,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 68711
+          },
+          {
+            "noteId": 213,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 68915
+          },
+          {
+            "noteId": 214,
+            "judgement": "PERFECT",
+            "deltaMs": 16,
+            "reason": "press",
+            "timeMs": 68916
+          },
+          {
+            "noteId": 215,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 69505
+          },
+          {
+            "noteId": 216,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "hold-release",
+            "timeMs": 70396
+          },
+          {
+            "noteId": 217,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 70911
+          },
+          {
+            "noteId": 218,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 71610
+          },
+          {
+            "noteId": 219,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 71705
+          },
+          {
+            "noteId": 220,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 71905
+          },
+          {
+            "noteId": 221,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 72013
+          },
+          {
+            "noteId": 222,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 72308
+          },
+          {
+            "noteId": 223,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 72510
+          },
+          {
+            "noteId": 224,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 72712
+          },
+          {
+            "noteId": 225,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "hold-complete",
+            "timeMs": 73101
+          },
+          {
+            "noteId": 226,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 73102
+          },
+          {
+            "noteId": 227,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 73210
+          },
+          {
+            "noteId": 229,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 73706
+          },
+          {
+            "noteId": 228,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "hold-complete",
+            "timeMs": 74003
+          },
+          {
+            "noteId": 230,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 74006
+          },
+          {
+            "noteId": 231,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 74112
+          },
+          {
+            "noteId": 232,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "press",
+            "timeMs": 74512
+          },
+          {
+            "noteId": 233,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 74605
+          },
+          {
+            "noteId": 234,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 74715
+          },
+          {
+            "noteId": 235,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 75210
+          },
+          {
+            "noteId": 236,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 76115
+          },
+          {
+            "noteId": 237,
+            "judgement": "PERFECT",
+            "deltaMs": 16,
+            "reason": "press",
+            "timeMs": 76116
+          },
+          {
+            "noteId": 238,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 76302
+          },
+          {
+            "noteId": 240,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 76706
+          },
+          {
+            "noteId": 239,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "hold-release",
+            "timeMs": 76893
+          },
+          {
+            "noteId": 241,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 76909
+          },
+          {
+            "noteId": 242,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 77702
+          },
+          {
+            "noteId": 243,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "hold-release",
+            "timeMs": 78090
+          },
+          {
+            "noteId": 244,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 78510
+          },
+          {
+            "noteId": 245,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 78603
+          },
+          {
+            "noteId": 246,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 78806
+          },
+          {
+            "noteId": 247,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 78900
+          },
+          {
+            "noteId": 248,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 79504
+          },
+          {
+            "noteId": 249,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 79800
+          },
+          {
+            "noteId": 252,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 80206
+          },
+          {
+            "noteId": 250,
+            "judgement": "PERFECT",
+            "deltaMs": 12,
+            "reason": "hold-complete",
+            "timeMs": 80502
+          },
+          {
+            "noteId": 251,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "hold-release",
+            "timeMs": 80595
+          },
+          {
+            "noteId": 253,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 80906
+          },
+          {
+            "noteId": 254,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 81107
+          },
+          {
+            "noteId": 255,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 81310
+          },
+          {
+            "noteId": 256,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 81515
+          },
+          {
+            "noteId": 258,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 81609
+          },
+          {
+            "noteId": 259,
+            "judgement": "PERFECT",
+            "deltaMs": 1,
+            "reason": "press",
+            "timeMs": 81901
+          },
+          {
+            "noteId": 257,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "hold-release",
+            "timeMs": 81995
+          },
+          {
+            "noteId": 260,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 82104
+          },
+          {
+            "noteId": 261,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 82213
+          },
+          {
+            "noteId": 262,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 82305
+          },
+          {
+            "noteId": 263,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 82507
+          },
+          {
+            "noteId": 264,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 82805
+          },
+          {
+            "noteId": 265,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 83506
+          },
+          {
+            "noteId": 266,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 83600
+          },
+          {
+            "noteId": 267,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 83708
+          },
+          {
+            "noteId": 268,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 84003
+          },
+          {
+            "noteId": 269,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 84610
+          },
+          {
+            "noteId": 270,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 84905
+          },
+          {
+            "noteId": 271,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 85015
+          },
+          {
+            "noteId": 272,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 85405
+          },
+          {
+            "noteId": 273,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 85513
+          },
+          {
+            "noteId": 274,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 85808
+          },
+          {
+            "noteId": 275,
+            "judgement": "PERFECT",
+            "deltaMs": 4,
+            "reason": "press",
+            "timeMs": 86104
+          },
+          {
+            "noteId": 276,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 86510
+          },
+          {
+            "noteId": 277,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 86603
+          },
+          {
+            "noteId": 278,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 86805
+          },
+          {
+            "noteId": 279,
+            "judgement": "PERFECT",
+            "deltaMs": 8,
+            "reason": "press",
+            "timeMs": 87208
+          },
+          {
+            "noteId": 280,
+            "judgement": "PERFECT",
+            "deltaMs": 3,
+            "reason": "press",
+            "timeMs": 87703
+          },
+          {
+            "noteId": 281,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 88013
+          },
+          {
+            "noteId": 282,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 88105
+          },
+          {
+            "noteId": 283,
+            "judgement": "PERFECT",
+            "deltaMs": 6,
+            "reason": "press",
+            "timeMs": 88106
+          },
+          {
+            "noteId": 284,
+            "judgement": "PERFECT",
+            "deltaMs": 0,
+            "reason": "press",
+            "timeMs": 89600
+          },
+          {
+            "noteId": 285,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 89802
+          },
+          {
+            "noteId": 286,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 89911
+          },
+          {
+            "noteId": 287,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 90005
+          },
+          {
+            "noteId": 288,
+            "judgement": "PERFECT",
+            "deltaMs": 15,
+            "reason": "press",
+            "timeMs": 90315
+          },
+          {
+            "noteId": 289,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 90409
+          },
+          {
+            "noteId": 290,
+            "judgement": "PERFECT",
+            "deltaMs": 14,
+            "reason": "press",
+            "timeMs": 90814
+          },
+          {
+            "noteId": 291,
+            "judgement": "PERFECT",
+            "deltaMs": 7,
+            "reason": "press",
+            "timeMs": 91107
+          },
+          {
+            "noteId": 292,
+            "judgement": "PERFECT",
+            "deltaMs": 9,
+            "reason": "press",
+            "timeMs": 91309
+          },
+          {
+            "noteId": 293,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 91402
+          },
+          {
+            "noteId": 294,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "press",
+            "timeMs": 91513
+          },
+          {
+            "noteId": 295,
+            "judgement": "PERFECT",
+            "deltaMs": 5,
+            "reason": "press",
+            "timeMs": 91905
+          },
+          {
+            "noteId": 296,
+            "judgement": "PERFECT",
+            "deltaMs": 19,
+            "reason": "press",
+            "timeMs": 92719
+          },
+          {
+            "noteId": 297,
+            "judgement": "PERFECT",
+            "deltaMs": 10,
+            "reason": "press",
+            "timeMs": 93210
+          },
+          {
+            "noteId": 298,
+            "judgement": "PERFECT",
+            "deltaMs": 13,
+            "reason": "hold-complete",
+            "timeMs": 94000
+          },
+          {
+            "noteId": 299,
+            "judgement": "PERFECT",
+            "deltaMs": 2,
+            "reason": "press",
+            "timeMs": 94002
+          },
+          {
+            "noteId": 300,
+            "judgement": "PERFECT",
+            "deltaMs": 11,
+            "reason": "press",
+            "timeMs": 94111
+          }
+        ]
+      },
+      "result_dom": {
+        "rank": "S",
+        "score": "299,000",
+        "accuracy": "99.67%",
+        "combo": "298",
+        "perfect": "299",
+        "great": "0",
+        "good": "0",
+        "miss": "1",
+        "badge": "",
+        "best": "历史最佳 · 最佳 S · 100.00% · 最高连击 300",
+        "title": "结算 · 长街灯火 — 灯影节拍",
+        "resultVisible": true
+      },
+      "best": "{\"longstreet-expert\":{\"score\":300000,\"accuracy\":100,\"maxCombo\":300,\"rank\":\"S\",\"fullCombo\":true,\"at\":1798350558551}}",
+      "expected": {
+        "totalNotes": 300,
+        "perfect": 299,
+        "great": 0,
+        "good": 0,
+        "miss": 1,
+        "score": 299000,
+        "accuracy": 99.67,
+        "maxCombo": 298,
+        "rank": "S"
+      },
+      "checks": [
+        {
+          "check": "result.totalNotes",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        },
+        {
+          "check": "result.perfect",
+          "expected": 299,
+          "actual": 299,
+          "pass": true
+        },
+        {
+          "check": "result.great",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.good",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.miss",
+          "expected": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "check": "result.score",
+          "expected": 299000,
+          "actual": 299000,
+          "pass": true
+        },
+        {
+          "check": "result.accuracy",
+          "expected": 99.67,
+          "actual": 99.67,
+          "pass": true
+        },
+        {
+          "check": "result.maxCombo",
+          "expected": 298,
+          "actual": 298,
+          "pass": true
+        },
+        {
+          "check": "result.rank",
+          "expected": "S",
+          "actual": "S",
+          "pass": true
+        },
+        {
+          "check": "history.perfect",
+          "expected": 299,
+          "actual": 299,
+          "pass": true
+        },
+        {
+          "check": "history.great",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "history.good",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "history.miss",
+          "expected": 1,
+          "actual": 1,
+          "pass": true
+        },
+        {
+          "check": "history.maxCombo",
+          "expected": 298,
+          "actual": 298,
+          "pass": true
+        }
+      ],
+      "final_state": "result",
+      "captured_at": "2026-12-27T05:50:56.076Z"
+    },
+    {
+      "run_name": "all-miss",
+      "lastResult": {
+        "totalNotes": 300,
+        "judged": 300,
+        "perfect": 0,
+        "great": 0,
+        "good": 0,
+        "miss": 300,
+        "score": 0,
+        "maxCombo": 0,
+        "accuracy": 0,
+        "rank": "D",
+        "fullCombo": false,
+        "allPerfect": false,
+        "completed": true
+      },
+      "history_summary": {
+        "judged": 300,
+        "PERFECT": 0,
+        "GREAT": 0,
+        "GOOD": 0,
+        "MISS": 300,
+        "maxCombo": 0,
+        "deltas": [
+          {
+            "noteId": 1,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 2240
+          },
+          {
+            "noteId": 2,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 2340
+          },
+          {
+            "noteId": 3,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 2640
+          },
+          {
+            "noteId": 4,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 2740
+          },
+          {
+            "noteId": 5,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 2840
+          },
+          {
+            "noteId": 6,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 3540
+          },
+          {
+            "noteId": 7,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 3540
+          },
+          {
+            "noteId": 8,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 3740
+          },
+          {
+            "noteId": 9,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 4340
+          },
+          {
+            "noteId": 10,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 4840
+          },
+          {
+            "noteId": 11,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 4840
+          },
+          {
+            "noteId": 12,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 5040
+          },
+          {
+            "noteId": 13,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 5540
+          },
+          {
+            "noteId": 14,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 5640
+          },
+          {
+            "noteId": 15,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 5640
+          },
+          {
+            "noteId": 16,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 6140
+          },
+          {
+            "noteId": 17,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 6340
+          },
+          {
+            "noteId": 18,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 6740
+          },
+          {
+            "noteId": 19,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 7540
+          },
+          {
+            "noteId": 20,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 7640
+          },
+          {
+            "noteId": 21,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 7740
+          },
+          {
+            "noteId": 22,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 8140
+          },
+          {
+            "noteId": 23,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 8640
+          },
+          {
+            "noteId": 24,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 8840
+          },
+          {
+            "noteId": 25,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 8840
+          },
+          {
+            "noteId": 26,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 9040
+          },
+          {
+            "noteId": 27,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 9240
+          },
+          {
+            "noteId": 28,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 9340
+          },
+          {
+            "noteId": 29,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 9640
+          },
+          {
+            "noteId": 30,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 9740
+          },
+          {
+            "noteId": 31,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 10140
+          },
+          {
+            "noteId": 32,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 10240
+          },
+          {
+            "noteId": 33,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 10340
+          },
+          {
+            "noteId": 34,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 11140
+          },
+          {
+            "noteId": 35,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 11240
+          },
+          {
+            "noteId": 36,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 11340
+          },
+          {
+            "noteId": 37,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 11440
+          },
+          {
+            "noteId": 38,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 11640
+          },
+          {
+            "noteId": 39,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 12440
+          },
+          {
+            "noteId": 40,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 12840
+          },
+          {
+            "noteId": 41,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 13140
+          },
+          {
+            "noteId": 42,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 13140
+          },
+          {
+            "noteId": 43,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 13540
+          },
+          {
+            "noteId": 44,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 13940
+          },
+          {
+            "noteId": 45,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 14240
+          },
+          {
+            "noteId": 46,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 14540
+          },
+          {
+            "noteId": 47,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 14640
+          },
+          {
+            "noteId": 48,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 14640
+          },
+          {
+            "noteId": 49,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 14940
+          },
+          {
+            "noteId": 50,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 16040
+          },
+          {
+            "noteId": 51,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 16140
+          },
+          {
+            "noteId": 52,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 16240
+          },
+          {
+            "noteId": 53,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 16540
+          },
+          {
+            "noteId": 54,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 16840
+          },
+          {
+            "noteId": 55,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 16940
+          },
+          {
+            "noteId": 56,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 17140
+          },
+          {
+            "noteId": 57,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 17340
+          },
+          {
+            "noteId": 58,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 17640
+          },
+          {
+            "noteId": 59,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 17840
+          },
+          {
+            "noteId": 60,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 17940
+          },
+          {
+            "noteId": 61,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 18040
+          },
+          {
+            "noteId": 62,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 18440
+          },
+          {
+            "noteId": 63,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 18640
+          },
+          {
+            "noteId": 64,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 18840
+          },
+          {
+            "noteId": 65,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 18840
+          },
+          {
+            "noteId": 66,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 19040
+          },
+          {
+            "noteId": 67,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 19140
+          },
+          {
+            "noteId": 68,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 19440
+          },
+          {
+            "noteId": 69,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 19640
+          },
+          {
+            "noteId": 70,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 19840
+          },
+          {
+            "noteId": 71,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 20040
+          },
+          {
+            "noteId": 72,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 20440
+          },
+          {
+            "noteId": 73,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 21340
+          },
+          {
+            "noteId": 74,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 21640
+          },
+          {
+            "noteId": 75,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 22040
+          },
+          {
+            "noteId": 76,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 22240
+          },
+          {
+            "noteId": 77,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 22740
+          },
+          {
+            "noteId": 78,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 23540
+          },
+          {
+            "noteId": 79,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 23640
+          },
+          {
+            "noteId": 80,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 23740
+          },
+          {
+            "noteId": 81,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 24040
+          },
+          {
+            "noteId": 82,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 24240
+          },
+          {
+            "noteId": 83,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 24840
+          },
+          {
+            "noteId": 84,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 24940
+          },
+          {
+            "noteId": 85,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 25540
+          },
+          {
+            "noteId": 86,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 25640
+          },
+          {
+            "noteId": 87,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 25840
+          },
+          {
+            "noteId": 88,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 26840
+          },
+          {
+            "noteId": 89,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 26940
+          },
+          {
+            "noteId": 90,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 27040
+          },
+          {
+            "noteId": 91,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 27140
+          },
+          {
+            "noteId": 92,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 27140
+          },
+          {
+            "noteId": 93,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 27240
+          },
+          {
+            "noteId": 94,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 27540
+          },
+          {
+            "noteId": 95,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 27740
+          },
+          {
+            "noteId": 96,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 28640
+          },
+          {
+            "noteId": 97,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 28940
+          },
+          {
+            "noteId": 98,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 29240
+          },
+          {
+            "noteId": 99,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 29340
+          },
+          {
+            "noteId": 100,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 29740
+          },
+          {
+            "noteId": 101,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 29840
+          },
+          {
+            "noteId": 102,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 30540
+          },
+          {
+            "noteId": 103,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 30640
+          },
+          {
+            "noteId": 104,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 30740
+          },
+          {
+            "noteId": 105,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 30740
+          },
+          {
+            "noteId": 106,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 31240
+          },
+          {
+            "noteId": 107,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 31740
+          },
+          {
+            "noteId": 108,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 33340
+          },
+          {
+            "noteId": 109,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 33540
+          },
+          {
+            "noteId": 110,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 34440
+          },
+          {
+            "noteId": 111,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 34540
+          },
+          {
+            "noteId": 112,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 34640
+          },
+          {
+            "noteId": 113,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 34740
+          },
+          {
+            "noteId": 114,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 35240
+          },
+          {
+            "noteId": 115,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 35440
+          },
+          {
+            "noteId": 116,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 35840
+          },
+          {
+            "noteId": 117,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 36840
+          },
+          {
+            "noteId": 118,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 36940
+          },
+          {
+            "noteId": 119,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 37240
+          },
+          {
+            "noteId": 120,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 38040
+          },
+          {
+            "noteId": 121,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 38640
+          },
+          {
+            "noteId": 122,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 38640
+          },
+          {
+            "noteId": 123,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 38940
+          },
+          {
+            "noteId": 124,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 38940
+          },
+          {
+            "noteId": 125,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 39140
+          },
+          {
+            "noteId": 126,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 40140
+          },
+          {
+            "noteId": 127,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 40340
+          },
+          {
+            "noteId": 128,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 40440
+          },
+          {
+            "noteId": 129,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 40540
+          },
+          {
+            "noteId": 130,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 40940
+          },
+          {
+            "noteId": 131,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 41340
+          },
+          {
+            "noteId": 132,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 41440
+          },
+          {
+            "noteId": 133,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 41740
+          },
+          {
+            "noteId": 134,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 42140
+          },
+          {
+            "noteId": 135,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 42440
+          },
+          {
+            "noteId": 136,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 42640
+          },
+          {
+            "noteId": 137,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 43040
+          },
+          {
+            "noteId": 138,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 43440
+          },
+          {
+            "noteId": 139,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 43840
+          },
+          {
+            "noteId": 140,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 43940
+          },
+          {
+            "noteId": 141,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 43940
+          },
+          {
+            "noteId": 142,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 44240
+          },
+          {
+            "noteId": 143,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 44740
+          },
+          {
+            "noteId": 144,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 44940
+          },
+          {
+            "noteId": 145,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 45040
+          },
+          {
+            "noteId": 146,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 45340
+          },
+          {
+            "noteId": 147,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 45740
+          },
+          {
+            "noteId": 148,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 45840
+          },
+          {
+            "noteId": 149,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 46040
+          },
+          {
+            "noteId": 150,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 47040
+          },
+          {
+            "noteId": 151,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 47240
+          },
+          {
+            "noteId": 152,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 47540
+          },
+          {
+            "noteId": 153,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 47740
+          },
+          {
+            "noteId": 154,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 48040
+          },
+          {
+            "noteId": 155,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 48640
+          },
+          {
+            "noteId": 156,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 48940
+          },
+          {
+            "noteId": 157,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 50140
+          },
+          {
+            "noteId": 158,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 50240
+          },
+          {
+            "noteId": 159,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 50940
+          },
+          {
+            "noteId": 160,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 51040
+          },
+          {
+            "noteId": 161,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 51740
+          },
+          {
+            "noteId": 162,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 52540
+          },
+          {
+            "noteId": 163,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 52740
+          },
+          {
+            "noteId": 164,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 52740
+          },
+          {
+            "noteId": 165,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 53540
+          },
+          {
+            "noteId": 166,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 53840
+          },
+          {
+            "noteId": 167,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 54540
+          },
+          {
+            "noteId": 168,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 54540
+          },
+          {
+            "noteId": 169,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 55040
+          },
+          {
+            "noteId": 170,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 55140
+          },
+          {
+            "noteId": 171,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 55140
+          },
+          {
+            "noteId": 172,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 55840
+          },
+          {
+            "noteId": 173,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 56236
+          },
+          {
+            "noteId": 174,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 56436
+          },
+          {
+            "noteId": 175,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 56636
+          },
+          {
+            "noteId": 176,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 56936
+          },
+          {
+            "noteId": 177,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 57440
+          },
+          {
+            "noteId": 178,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 57540
+          },
+          {
+            "noteId": 179,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 57740
+          },
+          {
+            "noteId": 180,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 58040
+          },
+          {
+            "noteId": 181,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 58040
+          },
+          {
+            "noteId": 182,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 58536
+          },
+          {
+            "noteId": 183,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 58536
+          },
+          {
+            "noteId": 184,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 59040
+          },
+          {
+            "noteId": 185,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 59236
+          },
+          {
+            "noteId": 186,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 59236
+          },
+          {
+            "noteId": 187,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 60136
+          },
+          {
+            "noteId": 188,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 60636
+          },
+          {
+            "noteId": 189,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 60940
+          },
+          {
+            "noteId": 190,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 61136
+          },
+          {
+            "noteId": 191,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 61440
+          },
+          {
+            "noteId": 192,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 61836
+          },
+          {
+            "noteId": 193,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 61936
+          },
+          {
+            "noteId": 194,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 62341
+          },
+          {
+            "noteId": 195,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 62436
+          },
+          {
+            "noteId": 196,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 62736
+          },
+          {
+            "noteId": 197,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 63440
+          },
+          {
+            "noteId": 198,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 63540
+          },
+          {
+            "noteId": 199,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 63836
+          },
+          {
+            "noteId": 200,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 64141
+          },
+          {
+            "noteId": 201,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 65240
+          },
+          {
+            "noteId": 202,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 65541
+          },
+          {
+            "noteId": 203,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 65640
+          },
+          {
+            "noteId": 204,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 66740
+          },
+          {
+            "noteId": 205,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 66941
+          },
+          {
+            "noteId": 206,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 66941
+          },
+          {
+            "noteId": 207,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 67336
+          },
+          {
+            "noteId": 208,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 67536
+          },
+          {
+            "noteId": 209,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 68041
+          },
+          {
+            "noteId": 210,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 68241
+          },
+          {
+            "noteId": 211,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 68641
+          },
+          {
+            "noteId": 212,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 68836
+          },
+          {
+            "noteId": 213,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 69041
+          },
+          {
+            "noteId": 214,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 69041
+          },
+          {
+            "noteId": 215,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 69640
+          },
+          {
+            "noteId": 216,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 70136
+          },
+          {
+            "noteId": 217,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 71040
+          },
+          {
+            "noteId": 218,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 71736
+          },
+          {
+            "noteId": 219,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 71836
+          },
+          {
+            "noteId": 220,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 72040
+          },
+          {
+            "noteId": 221,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 72136
+          },
+          {
+            "noteId": 222,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 72436
+          },
+          {
+            "noteId": 223,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 72636
+          },
+          {
+            "noteId": 224,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 72836
+          },
+          {
+            "noteId": 225,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 72836
+          },
+          {
+            "noteId": 226,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 73236
+          },
+          {
+            "noteId": 227,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 73336
+          },
+          {
+            "noteId": 228,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 73736
+          },
+          {
+            "noteId": 229,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 73836
+          },
+          {
+            "noteId": 230,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 74136
+          },
+          {
+            "noteId": 231,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 74236
+          },
+          {
+            "noteId": 232,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 74636
+          },
+          {
+            "noteId": 233,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 74736
+          },
+          {
+            "noteId": 234,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 74836
+          },
+          {
+            "noteId": 235,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 75336
+          },
+          {
+            "noteId": 236,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 76241
+          },
+          {
+            "noteId": 237,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 76241
+          },
+          {
+            "noteId": 238,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 76441
+          },
+          {
+            "noteId": 239,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 76636
+          },
+          {
+            "noteId": 240,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 76836
+          },
+          {
+            "noteId": 241,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 77036
+          },
+          {
+            "noteId": 242,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 77836
+          },
+          {
+            "noteId": 243,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 77836
+          },
+          {
+            "noteId": 244,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 78636
+          },
+          {
+            "noteId": 245,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 78736
+          },
+          {
+            "noteId": 246,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 78936
+          },
+          {
+            "noteId": 247,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 79036
+          },
+          {
+            "noteId": 248,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 79636
+          },
+          {
+            "noteId": 249,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 79936
+          },
+          {
+            "noteId": 250,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 80236
+          },
+          {
+            "noteId": 251,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 80336
+          },
+          {
+            "noteId": 252,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 80336
+          },
+          {
+            "noteId": 253,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 81036
+          },
+          {
+            "noteId": 254,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 81236
+          },
+          {
+            "noteId": 255,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 81436
+          },
+          {
+            "noteId": 256,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 81641
+          },
+          {
+            "noteId": 257,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 81736
+          },
+          {
+            "noteId": 258,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 81736
+          },
+          {
+            "noteId": 259,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 82036
+          },
+          {
+            "noteId": 260,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 82236
+          },
+          {
+            "noteId": 261,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 82336
+          },
+          {
+            "noteId": 262,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 82436
+          },
+          {
+            "noteId": 263,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 82636
+          },
+          {
+            "noteId": 264,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 82936
+          },
+          {
+            "noteId": 265,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 83636
+          },
+          {
+            "noteId": 266,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 83736
+          },
+          {
+            "noteId": 267,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 83836
+          },
+          {
+            "noteId": 268,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 84136
+          },
+          {
+            "noteId": 269,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 84736
+          },
+          {
+            "noteId": 270,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 85036
+          },
+          {
+            "noteId": 271,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 85136
+          },
+          {
+            "noteId": 272,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 85536
+          },
+          {
+            "noteId": 273,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 85636
+          },
+          {
+            "noteId": 274,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 85936
+          },
+          {
+            "noteId": 275,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 86236
+          },
+          {
+            "noteId": 276,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 86636
+          },
+          {
+            "noteId": 277,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 86736
+          },
+          {
+            "noteId": 278,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 86936
+          },
+          {
+            "noteId": 279,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 87336
+          },
+          {
+            "noteId": 280,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 87836
+          },
+          {
+            "noteId": 281,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 88136
+          },
+          {
+            "noteId": 282,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 88236
+          },
+          {
+            "noteId": 283,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 88236
+          },
+          {
+            "noteId": 284,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 89736
+          },
+          {
+            "noteId": 285,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 89936
+          },
+          {
+            "noteId": 286,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 90036
+          },
+          {
+            "noteId": 287,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 90136
+          },
+          {
+            "noteId": 288,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 90436
+          },
+          {
+            "noteId": 289,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 90536
+          },
+          {
+            "noteId": 290,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 90936
+          },
+          {
+            "noteId": 291,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 91236
+          },
+          {
+            "noteId": 292,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 91436
+          },
+          {
+            "noteId": 293,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 91536
+          },
+          {
+            "noteId": 294,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 91636
+          },
+          {
+            "noteId": 295,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 92036
+          },
+          {
+            "noteId": 296,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 92836
+          },
+          {
+            "noteId": 297,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 93336
+          },
+          {
+            "noteId": 298,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 93736
+          },
+          {
+            "noteId": 299,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 94136
+          },
+          {
+            "noteId": 300,
+            "judgement": "MISS",
+            "deltaMs": null,
+            "reason": "miss",
+            "timeMs": 94236
+          }
+        ]
+      },
+      "result_dom": {
+        "rank": "D",
+        "score": "0",
+        "accuracy": "0.00%",
+        "combo": "0",
+        "perfect": "0",
+        "great": "0",
+        "good": "0",
+        "miss": "300",
+        "badge": "",
+        "best": "历史最佳 · 最佳 S · 100.00% · 最高连击 300",
+        "title": "结算 · 长街灯火 — 灯影节拍",
+        "resultVisible": true
+      },
+      "best": "{\"longstreet-expert\":{\"score\":300000,\"accuracy\":100,\"maxCombo\":300,\"rank\":\"S\",\"fullCombo\":true,\"at\":1798350558551}}",
+      "expected": {
+        "totalNotes": 300,
+        "perfect": 0,
+        "great": 0,
+        "good": 0,
+        "miss": 300,
+        "score": 0,
+        "accuracy": 0.0,
+        "maxCombo": 0,
+        "rank": "D"
+      },
+      "checks": [
+        {
+          "check": "result.totalNotes",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        },
+        {
+          "check": "result.perfect",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.great",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.good",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.miss",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        },
+        {
+          "check": "result.score",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.accuracy",
+          "expected": 0.0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.maxCombo",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "result.rank",
+          "expected": "D",
+          "actual": "D",
+          "pass": true
+        },
+        {
+          "check": "history.perfect",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "history.great",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "history.good",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        },
+        {
+          "check": "history.miss",
+          "expected": 300,
+          "actual": 300,
+          "pass": true
+        },
+        {
+          "check": "history.maxCombo",
+          "expected": 0,
+          "actual": 0,
+          "pass": true
+        }
+      ],
+      "final_state": "result",
+      "captured_at": "2026-12-27T05:52:33.546Z"
+    }
+  ],
+  "menu_after_reload": {
+    "screen": "menu",
+    "title": "灯影节拍 · Lantern Beat",
+    "cards": [
+      {
+        "title": "灯市初上",
+        "best": "尚未挑战 · 选一档难度开始",
+        "buttons": [
+          {
+            "aria": "灯市初上 入门 Lv.2 开始",
+            "chart": "charts/opening/easy.json",
+            "text": "入门\nLv.2 · 64 音符"
+          },
+          {
+            "aria": "灯市初上 中等 Lv.5 开始",
+            "chart": "charts/opening/normal.json",
+            "text": "中等\nLv.5 · 96 音符"
+          },
+          {
+            "aria": "灯市初上 困难 Lv.8 开始",
+            "chart": "charts/opening/hard.json",
+            "text": "困难\nLv.8 · 128 音符"
+          },
+          {
+            "aria": "灯市初上 专家 Lv.11 开始",
+            "chart": "charts/opening/expert.json",
+            "text": "专家\nLv.11 · 176 音符"
+          }
+        ]
+      },
+      {
+        "title": "雨打青瓦",
+        "best": "尚未挑战 · 选一档难度开始",
+        "buttons": [
+          {
+            "aria": "雨打青瓦 入门 Lv.3 开始",
+            "chart": "charts/rain/easy.json",
+            "text": "入门\nLv.3 · 80 音符"
+          },
+          {
+            "aria": "雨打青瓦 中等 Lv.6 开始",
+            "chart": "charts/rain/normal.json",
+            "text": "中等\nLv.6 · 112 音符"
+          },
+          {
+            "aria": "雨打青瓦 困难 Lv.9 开始",
+            "chart": "charts/rain/hard.json",
+            "text": "困难\nLv.9 · 180 音符"
+          },
+          {
+            "aria": "雨打青瓦 专家 Lv.12 开始",
+            "chart": "charts/rain/expert.json",
+            "text": "专家\nLv.12 · 240 音符"
+          }
+        ]
+      },
+      {
+        "title": "长街灯火",
+        "best": "最佳 S · 100.00% · 最高连击 300",
+        "buttons": [
+          {
+            "aria": "长街灯火 入门 Lv.4 开始",
+            "chart": "charts/longstreet/easy.json",
+            "text": "入门\nLv.4 · 96 音符"
+          },
+          {
+            "aria": "长街灯火 中等 Lv.7 开始",
+            "chart": "charts/longstreet/normal.json",
+            "text": "中等\nLv.7 · 150 音符"
+          },
+          {
+            "aria": "长街灯火 困难 Lv.10 开始",
+            "chart": "charts/longstreet/hard.json",
+            "text": "困难\nLv.10 · 224 音符"
+          },
+          {
+            "aria": "长街灯火 专家 Lv.13 开始",
+            "chart": "charts/longstreet/expert.json",
+            "text": "专家\nLv.13 · 300 音符"
+          }
+        ]
+      }
+    ],
+    "buttonCount": 12,
+    "best": "{\"longstreet-expert\":{\"score\":300000,\"accuracy\":100,\"maxCombo\":300,\"rank\":\"S\",\"fullCombo\":true,\"at\":1798350558551}}"
+  },
+  "best_after_reload": "{\"longstreet-expert\":{\"score\":300000,\"accuracy\":100,\"maxCombo\":300,\"rank\":\"S\",\"fullCombo\":true,\"at\":1798350558551}}",
+  "checks": [
+    {
+      "check": "all-perfect",
+      "expected": "300/300 S 300000",
+      "actual": "300/300 S 300000",
+      "pass": true
+    },
+    {
+      "check": "one-miss",
+      "expected": "299 PERFECT / 1 MISS / 99.67 / S",
+      "actual": "299/300 1 99.67 S",
+      "pass": true
+    },
+    {
+      "check": "all-miss",
+      "expected": "300 MISS / 0 / D",
+      "actual": "300 0 D",
+      "pass": true
+    },
+    {
+      "check": "reload_best_persisted",
+      "expected": "300000 score record",
+      "actual": "{\"longstreet-expert\":{\"score\":300000,\"accuracy\":100,\"maxCombo\":300,\"rank\":\"S\",\"fullCombo\":true,\"at\":1798350558551}}",
+      "pass": true
+    }
+  ],
+  "console": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "url": "http://127.0.0.1:56519/favicon.ico",
+      "line": 0,
+      "column": 0,
+      "wall": "2026-12-27T05:47:41.477Z"
+    }
+  ],
+  "page_errors": [],
+  "http_errors": [],
+  "failed_requests": []
+}

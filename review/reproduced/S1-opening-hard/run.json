@@ -1,0 +1,1199 @@
+{
+  "schema_version": "1.0",
+  "version_commit": "397921009b050c4b4baeb53ed27f777c8893f979",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "node": "v22.24.0",
+    "browser": "Google Chrome 158.0.8127.108 (headless via Playwright CDP)",
+    "viewport": "1280x800",
+    "server": "http://127.0.0.1:56519 (temporary local static server for the experiment only)",
+    "audio_audibility": "not physically auditioned; AudioContext oscillator scheduling was instrumented"
+  },
+  "started_at": "2026-12-27T05:44:26.076Z",
+  "scenario_id": "S1-opening-hard",
+  "chart_file": "charts/opening/hard.json",
+  "chart_id": "opening-hard",
+  "chart_sha256": "0cae95dd4f090994bb1f950178dc352493800afd8d9f33e38c4f7ccf3cfd6f4b",
+  "ended_at": "2026-12-27T05:45:59.184Z",
+  "menu": {
+    "screen": "menu",
+    "title": "灯影节拍 · Lantern Beat",
+    "cards": [
+      {
+        "title": "灯市初上",
+        "best": "尚未挑战 · 选一档难度开始",
+        "buttons": [
+          {
+            "aria": "灯市初上 入门 Lv.2 开始",
+            "chart": "charts/opening/easy.json",
+            "text": "入门\nLv.2 · 64 音符"
+          },
+          {
+            "aria": "灯市初上 中等 Lv.5 开始",
+            "chart": "charts/opening/normal.json",
+            "text": "中等\nLv.5 · 96 音符"
+          },
+          {
+            "aria": "灯市初上 困难 Lv.8 开始",
+            "chart": "charts/opening/hard.json",
+            "text": "困难\nLv.8 · 128 音符"
+          },
+          {
+            "aria": "灯市初上 专家 Lv.11 开始",
+            "chart": "charts/opening/expert.json",
+            "text": "专家\nLv.11 · 176 音符"
+          }
+        ]
+      },
+      {
+        "title": "雨打青瓦",
+        "best": "尚未挑战 · 选一档难度开始",
+        "buttons": [
+          {
+            "aria": "雨打青瓦 入门 Lv.3 开始",
+            "chart": "charts/rain/easy.json",
+            "text": "入门\nLv.3 · 80 音符"
+          },
+          {
+            "aria": "雨打青瓦 中等 Lv.6 开始",
+            "chart": "charts/rain/normal.json",
+            "text": "中等\nLv.6 · 112 音符"
+          },
+          {
+            "aria": "雨打青瓦 困难 Lv.9 开始",
+            "chart": "charts/rain/hard.json",
+            "text": "困难\nLv.9 · 180 音符"
+          },
+          {
+            "aria": "雨打青瓦 专家 Lv.12 开始",
+            "chart": "charts/rain/expert.json",
+            "text": "专家\nLv.12 · 240 音符"
+          }
+        ]
+      },
+      {
+        "title": "长街灯火",
+        "best": "尚未挑战 · 选一档难度开始",
+        "buttons": [
+          {
+            "aria": "长街灯火 入门 Lv.4 开始",
+            "chart": "charts/longstreet/easy.json",
+            "text": "入门\nLv.4 · 96 音符"
+          },
+          {
+            "aria": "长街灯火 中等 Lv.7 开始",
+            "chart": "charts/longstreet/normal.json",
+            "text": "中等\nLv.7 · 150 音符"
+          },
+          {
+            "aria": "长街灯火 困难 Lv.10 开始",
+            "chart": "charts/longstreet/hard.json",
+            "text": "困难\nLv.10 · 224 音符"
+          },
+          {
+            "aria": "长街灯火 专家 Lv.13 开始",
+            "chart": "charts/longstreet/expert.json",
+            "text": "专家\nLv.13 · 300 音符"
+          }
+        ]
+      }
+    ],
+    "buttonCount": 12,
+    "best": null
+  },
+  "started_clock": {
+    "state": "play",
+    "timeMs": 96,
+    "paused": false,
+    "ended": false,
+    "chart": "opening-hard",
+    "perf_now": 4120.5,
+    "startPerf": 4022.5,
+    "pausedAt": 0
+  },
+  "plan": {
+    "delays_ms": {
+      "3": 68,
+      "5": 108
+    },
+    "skip_note_ids": [
+      8
+    ],
+    "extra_empty_press_at_ms": 8000
+  },
+  "final_state": "result",
+  "lastResult": {
+    "totalNotes": 128,
+    "judged": 128,
+    "perfect": 125,
+    "great": 1,
+    "good": 1,
+    "miss": 1,
+    "score": 126100,
+    "maxCombo": 120,
+    "accuracy": 98.52,
+    "rank": "S",
+    "fullCombo": false,
+    "allPerfect": false,
+    "completed": true
+  },
+  "history_summary": {
+    "judged": 128,
+    "PERFECT": 125,
+    "GREAT": 1,
+    "GOOD": 1,
+    "MISS": 1,
+    "maxCombo": 120,
+    "deltas": [
+      {
+        "noteId": 1,
+        "judgement": "PERFECT",
+        "deltaMs": 11,
+        "reason": "press",
+        "timeMs": 2167
+      },
+      {
+        "noteId": 2,
+        "judgement": "PERFECT",
+        "deltaMs": 1,
+        "reason": "press",
+        "timeMs": 3407
+      },
+      {
+        "noteId": 3,
+        "judgement": "GREAT",
+        "deltaMs": 81,
+        "reason": "press",
+        "timeMs": 4893
+      },
+      {
+        "noteId": 4,
+        "judgement": "PERFECT",
+        "deltaMs": 0,
+        "reason": "press",
+        "timeMs": 5125
+      },
+      {
+        "noteId": 5,
+        "judgement": "GOOD",
+        "deltaMs": 109,
+        "reason": "press",
+        "timeMs": 5390
+      },
+      {
+        "noteId": 6,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 5593
+      },
+      {
+        "noteId": 7,
+        "judgement": "PERFECT",
+        "deltaMs": 6,
+        "reason": "press",
+        "timeMs": 7475
+      },
+      {
+        "noteId": 8,
+        "judgement": "MISS",
+        "deltaMs": null,
+        "reason": "miss",
+        "timeMs": 8701
+      },
+      {
+        "noteId": 9,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 9193
+      },
+      {
+        "noteId": 10,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 9503
+      },
+      {
+        "noteId": 11,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 10748
+      },
+      {
+        "noteId": 12,
+        "judgement": "PERFECT",
+        "deltaMs": -3,
+        "reason": "press",
+        "timeMs": 10903
+      },
+      {
+        "noteId": 13,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 10904
+      },
+      {
+        "noteId": 14,
+        "judgement": "PERFECT",
+        "deltaMs": 10,
+        "reason": "press",
+        "timeMs": 11698
+      },
+      {
+        "noteId": 16,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 12005
+      },
+      {
+        "noteId": 15,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "hold-release",
+        "timeMs": 12613
+      },
+      {
+        "noteId": 17,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 14659
+      },
+      {
+        "noteId": 18,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 15441
+      },
+      {
+        "noteId": 19,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 15755
+      },
+      {
+        "noteId": 20,
+        "judgement": "PERFECT",
+        "deltaMs": 7,
+        "reason": "press",
+        "timeMs": 15913
+      },
+      {
+        "noteId": 21,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 16999
+      },
+      {
+        "noteId": 22,
+        "judgement": "PERFECT",
+        "deltaMs": 13,
+        "reason": "press",
+        "timeMs": 18263
+      },
+      {
+        "noteId": 23,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 18883
+      },
+      {
+        "noteId": 24,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 19039
+      },
+      {
+        "noteId": 25,
+        "judgement": "PERFECT",
+        "deltaMs": 13,
+        "reason": "press",
+        "timeMs": 21857
+      },
+      {
+        "noteId": 26,
+        "judgement": "PERFECT",
+        "deltaMs": 15,
+        "reason": "press",
+        "timeMs": 21859
+      },
+      {
+        "noteId": 27,
+        "judgement": "PERFECT",
+        "deltaMs": 10,
+        "reason": "press",
+        "timeMs": 23260
+      },
+      {
+        "noteId": 28,
+        "judgement": "PERFECT",
+        "deltaMs": 6,
+        "reason": "press",
+        "timeMs": 23725
+      },
+      {
+        "noteId": 29,
+        "judgement": "PERFECT",
+        "deltaMs": 0,
+        "reason": "press",
+        "timeMs": 24969
+      },
+      {
+        "noteId": 30,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 28097
+      },
+      {
+        "noteId": 31,
+        "judgement": "PERFECT",
+        "deltaMs": 4,
+        "reason": "press",
+        "timeMs": 28098
+      },
+      {
+        "noteId": 32,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 28253
+      },
+      {
+        "noteId": 33,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 28873
+      },
+      {
+        "noteId": 34,
+        "judgement": "PERFECT",
+        "deltaMs": 0,
+        "reason": "press",
+        "timeMs": 28875
+      },
+      {
+        "noteId": 35,
+        "judgement": "PERFECT",
+        "deltaMs": 11,
+        "reason": "press",
+        "timeMs": 29823
+      },
+      {
+        "noteId": 36,
+        "judgement": "PERFECT",
+        "deltaMs": 12,
+        "reason": "press",
+        "timeMs": 29824
+      },
+      {
+        "noteId": 37,
+        "judgement": "PERFECT",
+        "deltaMs": 2,
+        "reason": "press",
+        "timeMs": 30752
+      },
+      {
+        "noteId": 38,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 31534
+      },
+      {
+        "noteId": 39,
+        "judgement": "PERFECT",
+        "deltaMs": 1,
+        "reason": "press",
+        "timeMs": 32313
+      },
+      {
+        "noteId": 40,
+        "judgement": "PERFECT",
+        "deltaMs": 14,
+        "reason": "press",
+        "timeMs": 32952
+      },
+      {
+        "noteId": 41,
+        "judgement": "PERFECT",
+        "deltaMs": 13,
+        "reason": "press",
+        "timeMs": 33732
+      },
+      {
+        "noteId": 42,
+        "judgement": "PERFECT",
+        "deltaMs": 12,
+        "reason": "press",
+        "timeMs": 33887
+      },
+      {
+        "noteId": 43,
+        "judgement": "PERFECT",
+        "deltaMs": 11,
+        "reason": "press",
+        "timeMs": 34511
+      },
+      {
+        "noteId": 44,
+        "judgement": "PERFECT",
+        "deltaMs": 9,
+        "reason": "press",
+        "timeMs": 34978
+      },
+      {
+        "noteId": 45,
+        "judgement": "PERFECT",
+        "deltaMs": 1,
+        "reason": "press",
+        "timeMs": 37939
+      },
+      {
+        "noteId": 46,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 38404
+      },
+      {
+        "noteId": 47,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 38873
+      },
+      {
+        "noteId": 48,
+        "judgement": "PERFECT",
+        "deltaMs": -3,
+        "reason": "press",
+        "timeMs": 39028
+      },
+      {
+        "noteId": 49,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 39820
+      },
+      {
+        "noteId": 50,
+        "judgement": "PERFECT",
+        "deltaMs": 7,
+        "reason": "press",
+        "timeMs": 41069
+      },
+      {
+        "noteId": 51,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 41378
+      },
+      {
+        "noteId": 52,
+        "judgement": "PERFECT",
+        "deltaMs": 10,
+        "reason": "press",
+        "timeMs": 42479
+      },
+      {
+        "noteId": 53,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 45597
+      },
+      {
+        "noteId": 54,
+        "judgement": "PERFECT",
+        "deltaMs": 0,
+        "reason": "press",
+        "timeMs": 45750
+      },
+      {
+        "noteId": 56,
+        "judgement": "PERFECT",
+        "deltaMs": 11,
+        "reason": "press",
+        "timeMs": 47011
+      },
+      {
+        "noteId": 55,
+        "judgement": "PERFECT",
+        "deltaMs": 11,
+        "reason": "hold-release",
+        "timeMs": 47305
+      },
+      {
+        "noteId": 57,
+        "judgement": "PERFECT",
+        "deltaMs": -3,
+        "reason": "press",
+        "timeMs": 48403
+      },
+      {
+        "noteId": 58,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 48718
+      },
+      {
+        "noteId": 59,
+        "judgement": "PERFECT",
+        "deltaMs": 13,
+        "reason": "press",
+        "timeMs": 49201
+      },
+      {
+        "noteId": 60,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 49977
+      },
+      {
+        "noteId": 61,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 50289
+      },
+      {
+        "noteId": 63,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 50602
+      },
+      {
+        "noteId": 64,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 50758
+      },
+      {
+        "noteId": 65,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 50914
+      },
+      {
+        "noteId": 62,
+        "judgement": "PERFECT",
+        "deltaMs": 6,
+        "reason": "hold-release",
+        "timeMs": 51053
+      },
+      {
+        "noteId": 66,
+        "judgement": "PERFECT",
+        "deltaMs": 6,
+        "reason": "press",
+        "timeMs": 51068
+      },
+      {
+        "noteId": 67,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 51070
+      },
+      {
+        "noteId": 68,
+        "judgement": "PERFECT",
+        "deltaMs": 4,
+        "reason": "press",
+        "timeMs": 52473
+      },
+      {
+        "noteId": 70,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 53255
+      },
+      {
+        "noteId": 71,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 53411
+      },
+      {
+        "noteId": 69,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "hold-complete",
+        "timeMs": 53565
+      },
+      {
+        "noteId": 72,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 53873
+      },
+      {
+        "noteId": 73,
+        "judgement": "PERFECT",
+        "deltaMs": 4,
+        "reason": "press",
+        "timeMs": 55598
+      },
+      {
+        "noteId": 74,
+        "judgement": "PERFECT",
+        "deltaMs": 0,
+        "reason": "press",
+        "timeMs": 57469
+      },
+      {
+        "noteId": 75,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 58405
+      },
+      {
+        "noteId": 76,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 58560
+      },
+      {
+        "noteId": 77,
+        "judgement": "PERFECT",
+        "deltaMs": 11,
+        "reason": "press",
+        "timeMs": 59823
+      },
+      {
+        "noteId": 78,
+        "judgement": "PERFECT",
+        "deltaMs": 12,
+        "reason": "press",
+        "timeMs": 60293
+      },
+      {
+        "noteId": 79,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 62474
+      },
+      {
+        "noteId": 80,
+        "judgement": "PERFECT",
+        "deltaMs": 6,
+        "reason": "press",
+        "timeMs": 62475
+      },
+      {
+        "noteId": 81,
+        "judgement": "PERFECT",
+        "deltaMs": 6,
+        "reason": "press",
+        "timeMs": 62631
+      },
+      {
+        "noteId": 82,
+        "judgement": "PERFECT",
+        "deltaMs": 7,
+        "reason": "press",
+        "timeMs": 65288
+      },
+      {
+        "noteId": 83,
+        "judgement": "PERFECT",
+        "deltaMs": 2,
+        "reason": "press",
+        "timeMs": 66377
+      },
+      {
+        "noteId": 84,
+        "judgement": "PERFECT",
+        "deltaMs": 1,
+        "reason": "press",
+        "timeMs": 66532
+      },
+      {
+        "noteId": 85,
+        "judgement": "PERFECT",
+        "deltaMs": -3,
+        "reason": "press",
+        "timeMs": 67153
+      },
+      {
+        "noteId": 86,
+        "judgement": "PERFECT",
+        "deltaMs": -3,
+        "reason": "press",
+        "timeMs": 67778
+      },
+      {
+        "noteId": 87,
+        "judgement": "PERFECT",
+        "deltaMs": 14,
+        "reason": "press",
+        "timeMs": 68108
+      },
+      {
+        "noteId": 88,
+        "judgement": "PERFECT",
+        "deltaMs": 13,
+        "reason": "press",
+        "timeMs": 68419
+      },
+      {
+        "noteId": 89,
+        "judgement": "PERFECT",
+        "deltaMs": 10,
+        "reason": "press",
+        "timeMs": 70448
+      },
+      {
+        "noteId": 90,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "hold-release",
+        "timeMs": 71211
+      },
+      {
+        "noteId": 91,
+        "judgement": "PERFECT",
+        "deltaMs": 6,
+        "reason": "press",
+        "timeMs": 71694
+      },
+      {
+        "noteId": 92,
+        "judgement": "PERFECT",
+        "deltaMs": 4,
+        "reason": "press",
+        "timeMs": 72004
+      },
+      {
+        "noteId": 93,
+        "judgement": "PERFECT",
+        "deltaMs": 3,
+        "reason": "press",
+        "timeMs": 73253
+      },
+      {
+        "noteId": 94,
+        "judgement": "PERFECT",
+        "deltaMs": 2,
+        "reason": "press",
+        "timeMs": 73564
+      },
+      {
+        "noteId": 95,
+        "judgement": "PERFECT",
+        "deltaMs": 10,
+        "reason": "press",
+        "timeMs": 74354
+      },
+      {
+        "noteId": 96,
+        "judgement": "PERFECT",
+        "deltaMs": 11,
+        "reason": "press",
+        "timeMs": 74667
+      },
+      {
+        "noteId": 97,
+        "judgement": "PERFECT",
+        "deltaMs": 10,
+        "reason": "press",
+        "timeMs": 74979
+      },
+      {
+        "noteId": 98,
+        "judgement": "PERFECT",
+        "deltaMs": 9,
+        "reason": "press",
+        "timeMs": 75447
+      },
+      {
+        "noteId": 99,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 75914
+      },
+      {
+        "noteId": 100,
+        "judgement": "PERFECT",
+        "deltaMs": 4,
+        "reason": "press",
+        "timeMs": 76379
+      },
+      {
+        "noteId": 101,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 76849
+      },
+      {
+        "noteId": 102,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 77005
+      },
+      {
+        "noteId": 103,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 77161
+      },
+      {
+        "noteId": 104,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 78404
+      },
+      {
+        "noteId": 105,
+        "judgement": "PERFECT",
+        "deltaMs": -3,
+        "reason": "press",
+        "timeMs": 78559
+      },
+      {
+        "noteId": 106,
+        "judgement": "PERFECT",
+        "deltaMs": -2,
+        "reason": "press",
+        "timeMs": 78873
+      },
+      {
+        "noteId": 107,
+        "judgement": "PERFECT",
+        "deltaMs": 0,
+        "reason": "press",
+        "timeMs": 78875
+      },
+      {
+        "noteId": 108,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 79030
+      },
+      {
+        "noteId": 109,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 79343
+      },
+      {
+        "noteId": 110,
+        "judgement": "PERFECT",
+        "deltaMs": 12,
+        "reason": "press",
+        "timeMs": 80137
+      },
+      {
+        "noteId": 111,
+        "judgement": "PERFECT",
+        "deltaMs": 9,
+        "reason": "press",
+        "timeMs": 80603
+      },
+      {
+        "noteId": 112,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 80914
+      },
+      {
+        "noteId": 113,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 81843
+      },
+      {
+        "noteId": 114,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 82155
+      },
+      {
+        "noteId": 115,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 82311
+      },
+      {
+        "noteId": 116,
+        "judgement": "PERFECT",
+        "deltaMs": 1,
+        "reason": "press",
+        "timeMs": 82782
+      },
+      {
+        "noteId": 117,
+        "judgement": "PERFECT",
+        "deltaMs": 1,
+        "reason": "press",
+        "timeMs": 83563
+      },
+      {
+        "noteId": 118,
+        "judgement": "PERFECT",
+        "deltaMs": 14,
+        "reason": "press",
+        "timeMs": 83733
+      },
+      {
+        "noteId": 119,
+        "judgement": "PERFECT",
+        "deltaMs": -1,
+        "reason": "press",
+        "timeMs": 83874
+      },
+      {
+        "noteId": 120,
+        "judgement": "PERFECT",
+        "deltaMs": 11,
+        "reason": "press",
+        "timeMs": 84980
+      },
+      {
+        "noteId": 121,
+        "judgement": "PERFECT",
+        "deltaMs": 5,
+        "reason": "press",
+        "timeMs": 85599
+      },
+      {
+        "noteId": 122,
+        "judgement": "PERFECT",
+        "deltaMs": 0,
+        "reason": "press",
+        "timeMs": 85906
+      },
+      {
+        "noteId": 124,
+        "judgement": "PERFECT",
+        "deltaMs": 2,
+        "reason": "press",
+        "timeMs": 87627
+      },
+      {
+        "noteId": 123,
+        "judgement": "PERFECT",
+        "deltaMs": 2,
+        "reason": "hold-release",
+        "timeMs": 87924
+      },
+      {
+        "noteId": 125,
+        "judgement": "PERFECT",
+        "deltaMs": 0,
+        "reason": "press",
+        "timeMs": 88094
+      },
+      {
+        "noteId": 126,
+        "judgement": "PERFECT",
+        "deltaMs": 13,
+        "reason": "press",
+        "timeMs": 89513
+      },
+      {
+        "noteId": 127,
+        "judgement": "PERFECT",
+        "deltaMs": 8,
+        "reason": "press",
+        "timeMs": 89820
+      },
+      {
+        "noteId": 128,
+        "judgement": "PERFECT",
+        "deltaMs": 9,
+        "reason": "press",
+        "timeMs": 89821
+      }
+    ]
+  },
+  "result_dom": {
+    "rank": "S",
+    "score": "126,100",
+    "accuracy": "98.52%",
+    "combo": "120",
+    "perfect": "125",
+    "great": "1",
+    "good": "1",
+    "miss": "1",
+    "badge": "",
+    "best": "✦ 新纪录 · 最佳 S · 98.52% · 最高连击 120",
+    "title": "结算 · 灯市初上 — 灯影节拍",
+    "resultVisible": true
+  },
+  "best": "{\"opening-hard\":{\"score\":126100,\"accuracy\":98.52,\"maxCombo\":120,\"rank\":\"S\",\"fullCombo\":false,\"at\":1798350359011}}",
+  "expected": {
+    "totalNotes": 128,
+    "perfect": 125,
+    "great": 1,
+    "good": 1,
+    "miss": 1,
+    "score": 126100,
+    "accuracy": 98.52,
+    "maxCombo": 120,
+    "rank": "S"
+  },
+  "checks": [
+    {
+      "check": "result.totalNotes",
+      "expected": 128,
+      "actual": 128,
+      "pass": true
+    },
+    {
+      "check": "result.perfect",
+      "expected": 125,
+      "actual": 125,
+      "pass": true
+    },
+    {
+      "check": "result.great",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "check": "result.good",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "check": "result.miss",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "check": "result.score",
+      "expected": 126100,
+      "actual": 126100,
+      "pass": true
+    },
+    {
+      "check": "result.accuracy",
+      "expected": 98.52,
+      "actual": 98.52,
+      "pass": true
+    },
+    {
+      "check": "result.maxCombo",
+      "expected": 120,
+      "actual": 120,
+      "pass": true
+    },
+    {
+      "check": "result.rank",
+      "expected": "S",
+      "actual": "S",
+      "pass": true
+    },
+    {
+      "check": "history.perfect",
+      "expected": 125,
+      "actual": 125,
+      "pass": true
+    },
+    {
+      "check": "history.great",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "check": "history.good",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "check": "history.miss",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "check": "history.maxCombo",
+      "expected": 120,
+      "actual": 120,
+      "pass": true
+    },
+    {
+      "check": "history.note3",
+      "expected": "GREAT",
+      "actual": "GREAT",
+      "pass": true
+    },
+    {
+      "check": "history.note5",
+      "expected": "GOOD",
+      "actual": "GOOD",
+      "pass": true
+    },
+    {
+      "check": "history.note8",
+      "expected": "MISS",
+      "actual": "MISS",
+      "pass": true
+    }
+  ],
+  "console": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "url": "http://127.0.0.1:56519/favicon.ico",
+      "line": 0,
+      "column": 0,
+      "wall": "2026-12-27T05:44:25.368Z"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (File not found)",
+      "url": "http://127.0.0.1:56519/favicon.ico",
+      "line": 0,
+      "column": 0,
+      "wall": "2026-12-27T05:44:26.360Z"
+    }
+  ],
+  "page_errors": [],
+  "http_errors": [],
+  "failed_requests": [],
+  "review_event_count": 258
+}
