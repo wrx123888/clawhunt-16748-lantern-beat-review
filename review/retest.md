@@ -4,7 +4,7 @@
 
 | 问题 | 初测 | 修复后复测 | 最终状态 |
 |---|---|---|---|
-| LB-001 暂停继续后 BGM 从第0步重启 | S2 第一次完整跑（2026-12-27T05:11Z）在 audio_log 抓到：暂停前序列 …880,587.33,392；暂停→继续后从 587.33,392,261.63,... 重来，间隔1960.2ms | 只读评审，**不修改源码**，没有修复版可复测 | open / not_retested_after_fix |
+| LB-001 暂停继续后 BGM 从第0步重启 | 两批 S2 的 audio_log 都在索引 490 重新出现开局调度特征，时钟在暂停期间冻结。详见 [逐项复核](audit.md)。 | 冻结版只读评审，无修复版 | open / not_retested_after_fix |
 | LB-002 favicon.ico 404 | S1 首次加载→console2条404 | 同冻结版 pointer、browser tests 仍复现；交付前最终 wrapper 复跑 40/40 checks 通过，S1 console 2 条、S2/S3 各 1 条（同源 favicon 404、缓存时机影响计数） | open / reproduced_not_fixed |
 
 **无修复后复测**不是漏测：本单是评审不是修复开发；提出的修改建议仅供被评审方使用。若收到同版本的改动，可按 `README` 的复现入口重测并另立预算。
@@ -29,5 +29,5 @@ S2 第一次临时测量曾把「按 P 之前读到的 timeMs」与「P 已生�
 ## 4. 复现建议
 
 1. 在解压的交付根运行 `python tools/validate_review.py` → 应 PASS（结构、hash、证据引用）。
-2. 运行 `node tools/repro_playtest.mjs`（默认把三场景复跑证据写到 `review/reproduced/`，不改已发布的 `review/sessions/`）——交付前实测 489.9 秒，约 8–10 分钟；wrapper 读新 `run.json`，三场景共 40 checks、0 失败，`lastResult` 与发布值完全一致。console favicon 计数可能因缓存而少 1 条，但缺陷仍在。
+2. 经授权需要录制新样本时，`node tools/repro_playtest.mjs` 默认在包外创建独立目录。历史复跑耗时 489.9 秒，存于 `review/reproduced/`。不允许指向该目录。
 3. 不要在复跑后直接覆盖 review/sessions/ 的已发布证据；重跑结果用于对照，原证据保持不可变。

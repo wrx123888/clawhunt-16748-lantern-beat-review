@@ -27,12 +27,12 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any
 
-from playwright.async_api import async_playwright
+import tempfile
 
 
 ROOT = Path(__file__).resolve().parent.parent
 SNAPSHOT = ROOT / "snapshot"
-SESSIONS = ROOT / "review" / "sessions"
+SESSIONS: Path  # assigned only after safe-output checks
 VERSION_COMMIT = "397921009b050c4b4baeb53ed27f777c8893f979"
 CHROME = Path(
     os.environ.get(
@@ -682,6 +682,7 @@ async def main_async(only: set[str]) -> None:
     th = threading.Thread(target=srv.serve_forever, daemon=True)
     th.start()
     started_wall = time.monotonic()
+    from playwright.async_api import async_playwright
     async with async_playwright() as pw:
         browser = await pw.chromium.launch(
             headless=True,
@@ -707,9 +708,17 @@ async def main_async(only: set[str]) -> None:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", default="S1,S2,S3", help="comma separated scenarios")
-    ap.add_argument("--out", default="review/sessions", help="output directory (relative to delivery root, or absolute)")
+    ap.add_argument("--out", help="new directory outside the package, relative to root or absolute")
     args = ap.parse_args()
     only = {x.strip() for x in args.only.split(",") if x.strip()}
-    out = Path(args.out)
-    SESSIONS = out if out.is_absolute() else ROOT / out
-    asyncio.run(main_async(only))
+    if not only or not only <= {"S1", "S2", "S3"}:
+        ap.error("choose S1, S2 or S3")
+    out = Path(args.out) if args.out else ROOT.parent / ("lantern-retest-" + datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S-%f"))
+    SESSIONS = (ROOT / out).resolve()
+    if SESSIONS.is_relative_to(ROOT.resolve()) or SESSIONS.exists():
+        ap.error("choose a NEW output directory OUTSIDE the delivery; refusing to overwrite evidence")
+    SESSIONS.mkdir(parents=True, exist_ok=False)
+    print("Evidence:", SESSIONS)
+    with tempfile.TemporaryDirectory(dir=SESSIONS, prefix=".runner-") as temp:
+        os.environ.update(TEMP=temp, TMP=temp, TEMPDIR=temp)
+        asyncio.run(main_async(only))

@@ -3,8 +3,8 @@
  * One-command reproduction wrapper for order 16748 (Lantern Beat review).
  *
  *   node tools/repro_playtest.mjs
- *   node tools/repro_playtest.mjs --out review/reproduced
- *   node tools/repro_playtest.mjs --out review/reproduced --only S1,S2,S3
+ *   node tools/repro_playtest.mjs --out ../lantern-new-run
+ *   node tools/repro_playtest.mjs --out ../lantern-new-run --only S1,S2,S3
  *
  * Requires: Python 3.12, playwright (Python package) + installed real Chrome.
  * The Python runner opens the frozen snapshot through a local 127.0.0.1 test
@@ -13,12 +13,12 @@
  * the exit code and recorded check results; it does not modify the snapshot.
  */
 import { spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const DEFAULT_OUT = path.join(ROOT, "review", "reproduced");
+const DEFAULT_OUT = path.join(ROOT, "..", `lantern-retest-` + Date.now() + "-" + process.pid);
 const USAGE = "usage: node tools/repro_playtest.mjs [--out DIR] [--only S1,S2,S3]";
 let out = DEFAULT_OUT;
 let only = null;
@@ -34,39 +34,17 @@ for (let i = 2; i < process.argv.length; i++) {
 if (help) { console.log(USAGE); process.exit(0); }
 
 const outDir = path.resolve(ROOT, out);
-if (outDir === path.join(ROOT, "review", "sessions")) {
-  console.error("[repro] refusing to overwrite published evidence in review/sessions; choose another --out (default: review/reproduced)");
+const relative = path.relative(ROOT, outDir);
+if (existsSync(outDir) || (!relative.startsWith(".." + path.sep) && !path.isAbsolute(relative))) {
+  console.error("[repro] choose a NEW directory OUTSIDE the delivery. Published evidence is immutable.");
   process.exit(2);
 }
-
-// The default Windows TEMP directory on this account rejects Node's mkdtemp
-// with EPERM (PowerShell/Python still accept it). Use a fresh per-run temp
-// folder in the workspace for Playwright's driver, then remove it.
-const tempRoot = path.join(outDir, ".tmp-playwright");
-mkdirSync(tempRoot, { recursive: true });
-
-let res;
-try {
-  const py = process.env.PYTHON || (process.platform === "win32" ? "python" : "python3");
-  const pyArgs = ["-X", "utf8", path.join(ROOT, "tools", "review_playtest.py"), "--out", outDir];
-  if (only) pyArgs.push("--only", only);
-  console.log(`[repro] ${py} ${pyArgs.join(" ")}`);
-  console.log(`[repro] cwd ${ROOT}`);
-  res = spawnSync(py, pyArgs, {
-    cwd: ROOT,
-    stdio: "inherit",
-    env: {
-      ...process.env,
-      PYTHONIOENCODING: "utf-8",
-      PYTHONUTF8: "1",
-      TEMP: tempRoot,
-      TMP: tempRoot,
-      TEMPDIR: tempRoot,
-    },
-  });
-} finally {
-  try { rmSync(tempRoot, { recursive: true, force: true, maxRetries: 3 }); } catch { /* best effort */ }
-}
+const py = process.env.PYTHON || (process.platform === "win32" ? "python" : "python3");
+const pyArgs = ["-X", "utf8", path.join(ROOT, "tools", "review_playtest.py"), "--out", outDir];
+if (only) pyArgs.push("--only", only);
+const res = spawnSync(py, pyArgs, {
+  cwd: ROOT, stdio: "inherit", env: { ...process.env, PYTHONIOENCODING: "utf-8", PYTHONUTF8: "1" }
+});
 if (res.error) { console.error(`[repro] could not start Python: ${res.error.message}`); process.exit(1); }
 if (res.status !== 0) { console.error(`[repro] review runner exited with ${res.status}`); process.exit(res.status ?? 1); }
 
@@ -82,7 +60,8 @@ if (existsSync(outDir)) {
     if (!existsSync(f)) continue;
     const run = JSON.parse(readFileSync(f, "utf8"));
     const checks = run.checks || [];
-    const bad = checks.filter((c) => c.pass !== true).length;
+    const expected = {S1: 17, S2: 19, S3: 4}[name.slice(0, 2)];
+    const bad = checks.filter((c) => c.pass !== true).length + Number(checks.length !== expected);
     totalChecks += checks.length;
     failures += bad;
     summaries++;

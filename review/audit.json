@@ -1,0 +1,273 @@
+{
+  "version": "397921009b050c4b4baeb53ed27f777c8893f979",
+  "batches": {
+    "sessions": {
+      "S1": {
+        "path": "review/sessions/S1-opening-hard/run.json",
+        "chart_sha256": "0cae95dd4f090994bb1f950178dc352493800afd8d9f33e38c4f7ccf3cfd6f4b",
+        "checks": 17,
+        "games": [
+          {
+            "game": "single",
+            "input_rows": 254,
+            "totalNotes": 128,
+            "judged": 128,
+            "perfect": 125,
+            "great": 1,
+            "good": 1,
+            "miss": 1,
+            "score": 126100,
+            "maxCombo": 120,
+            "accuracy": 98.52,
+            "rank": "S",
+            "fullCombo": false,
+            "allPerfect": false,
+            "completed": true
+          }
+        ],
+        "input_rows": 254,
+        "favicon_404_utc": [
+          "2026-12-27T05:06:49.603Z",
+          "2026-12-27T05:06:50.437Z"
+        ]
+      },
+      "S2": {
+        "path": "review/sessions/S2-rain-normal-pause-restart/run.json",
+        "chart_sha256": "e300b4a451b66f7ce6f19d4d2757ebf683d15407abfca3d4e7ef3d04df561723",
+        "checks": 19,
+        "games": [
+          {
+            "game": "single",
+            "input_rows": 223,
+            "totalNotes": 112,
+            "judged": 112,
+            "perfect": 112,
+            "great": 0,
+            "good": 0,
+            "miss": 0,
+            "score": 112000,
+            "maxCombo": 112,
+            "accuracy": 100.0,
+            "rank": "S",
+            "fullCombo": true,
+            "allPerfect": true,
+            "completed": true
+          }
+        ],
+        "input_rows": 223,
+        "favicon_404_utc": [
+          "2026-12-27T05:10:59.762Z",
+          "2026-12-27T05:11:00.600Z"
+        ],
+        "pause": {
+          "clock_ms": 44026,
+          "resumed_ms": 44026,
+          "wall_pause_s": 1.735,
+          "previous_bgm_index": 485,
+          "previous_any_index": 489,
+          "resume_index": 490,
+          "matching_prefix_events": 13,
+          "marked_bgm_gap_ms": 1960.2,
+          "any_event_gap_ms": 1798.1
+        }
+      },
+      "S3": {
+        "path": "review/sessions/S3-longstreet-expert-persistence/run.json",
+        "chart_sha256": "cc03d618d9177b7eddee7e796f3323fd392cb1424d52d1b335dbde834ce5b6d7",
+        "checks": 4,
+        "games": [
+          {
+            "game": "all-perfect",
+            "input_rows": 599,
+            "totalNotes": 300,
+            "judged": 300,
+            "perfect": 300,
+            "great": 0,
+            "good": 0,
+            "miss": 0,
+            "score": 300000,
+            "maxCombo": 300,
+            "accuracy": 100.0,
+            "rank": "S",
+            "fullCombo": true,
+            "allPerfect": true,
+            "completed": true
+          },
+          {
+            "game": "one-miss",
+            "input_rows": 597,
+            "totalNotes": 300,
+            "judged": 300,
+            "perfect": 299,
+            "great": 0,
+            "good": 0,
+            "miss": 1,
+            "score": 299000,
+            "maxCombo": 298,
+            "accuracy": 99.67,
+            "rank": "S",
+            "fullCombo": false,
+            "allPerfect": false,
+            "completed": true
+          },
+          {
+            "game": "all-miss",
+            "input_rows": 0,
+            "totalNotes": 300,
+            "judged": 300,
+            "perfect": 0,
+            "great": 0,
+            "good": 0,
+            "miss": 300,
+            "score": 0,
+            "maxCombo": 0,
+            "accuracy": 0.0,
+            "rank": "D",
+            "fullCombo": false,
+            "allPerfect": false,
+            "completed": true
+          }
+        ],
+        "input_rows": 1196,
+        "favicon_404_utc": [
+          "2026-12-27T05:13:03.841Z",
+          "2026-12-27T05:13:04.709Z"
+        ],
+        "best_after_reload": 300000
+      }
+    },
+    "reproduced": {
+      "S1": {
+        "path": "review/reproduced/S1-opening-hard/run.json",
+        "chart_sha256": "0cae95dd4f090994bb1f950178dc352493800afd8d9f33e38c4f7ccf3cfd6f4b",
+        "checks": 17,
+        "games": [
+          {
+            "game": "single",
+            "input_rows": 254,
+            "totalNotes": 128,
+            "judged": 128,
+            "perfect": 125,
+            "great": 1,
+            "good": 1,
+            "miss": 1,
+            "score": 126100,
+            "maxCombo": 120,
+            "accuracy": 98.52,
+            "rank": "S",
+            "fullCombo": false,
+            "allPerfect": false,
+            "completed": true
+          }
+        ],
+        "input_rows": 254,
+        "favicon_404_utc": [
+          "2026-12-27T05:44:25.368Z",
+          "2026-12-27T05:44:26.360Z"
+        ]
+      },
+      "S2": {
+        "path": "review/reproduced/S2-rain-normal-pause-restart/run.json",
+        "chart_sha256": "e300b4a451b66f7ce6f19d4d2757ebf683d15407abfca3d4e7ef3d04df561723",
+        "checks": 19,
+        "games": [
+          {
+            "game": "single",
+            "input_rows": 223,
+            "totalNotes": 112,
+            "judged": 112,
+            "perfect": 112,
+            "great": 0,
+            "good": 0,
+            "miss": 0,
+            "score": 112000,
+            "maxCombo": 112,
+            "accuracy": 100.0,
+            "rank": "S",
+            "fullCombo": true,
+            "allPerfect": true,
+            "completed": true
+          }
+        ],
+        "input_rows": 223,
+        "favicon_404_utc": [
+          "2026-12-27T05:46:00.093Z"
+        ],
+        "pause": {
+          "clock_ms": 44016,
+          "resumed_ms": 44018,
+          "wall_pause_s": 1.719,
+          "previous_bgm_index": 485,
+          "previous_any_index": 489,
+          "resume_index": 490,
+          "matching_prefix_events": 13,
+          "marked_bgm_gap_ms": 1928.7,
+          "any_event_gap_ms": 1774.8
+        }
+      },
+      "S3": {
+        "path": "review/reproduced/S3-longstreet-expert-persistence/run.json",
+        "chart_sha256": "cc03d618d9177b7eddee7e796f3323fd392cb1424d52d1b335dbde834ce5b6d7",
+        "checks": 4,
+        "games": [
+          {
+            "game": "all-perfect",
+            "input_rows": 599,
+            "totalNotes": 300,
+            "judged": 300,
+            "perfect": 300,
+            "great": 0,
+            "good": 0,
+            "miss": 0,
+            "score": 300000,
+            "maxCombo": 300,
+            "accuracy": 100.0,
+            "rank": "S",
+            "fullCombo": true,
+            "allPerfect": true,
+            "completed": true
+          },
+          {
+            "game": "one-miss",
+            "input_rows": 597,
+            "totalNotes": 300,
+            "judged": 300,
+            "perfect": 299,
+            "great": 0,
+            "good": 0,
+            "miss": 1,
+            "score": 299000,
+            "maxCombo": 298,
+            "accuracy": 99.67,
+            "rank": "S",
+            "fullCombo": false,
+            "allPerfect": false,
+            "completed": true
+          },
+          {
+            "game": "all-miss",
+            "input_rows": 0,
+            "totalNotes": 300,
+            "judged": 300,
+            "perfect": 0,
+            "great": 0,
+            "good": 0,
+            "miss": 300,
+            "score": 0,
+            "maxCombo": 0,
+            "accuracy": 0.0,
+            "rank": "D",
+            "fullCombo": false,
+            "allPerfect": false,
+            "completed": true
+          }
+        ],
+        "input_rows": 1196,
+        "favicon_404_utc": [
+          "2026-12-27T05:47:41.477Z"
+        ],
+        "best_after_reload": 300000
+      }
+    }
+  }
+}

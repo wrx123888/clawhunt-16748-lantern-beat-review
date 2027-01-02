@@ -78,7 +78,7 @@
 
 - **版本/场景**：commit `3979210…`；`S2-rain-normal-pause-restart`；chart `rain-normal` sha256 `e300b4a4…`；timecode **44026 ms**。
 - **复现**：进入 `雨打青瓦·中等`；在 `timeMs≈44000` 按 P；确认 timeMs 冻结（44006→44026→等1.2s仍44026）；再按 P 继续。
-- **实际**：时钟和画面继续接续，但 AudioContext 对 oscillator 频率的 `setValueAtTime` 日志显示暂停→继续之间有 **1960.2 ms** 的间隙，随后旋律序列重新从 `[587.33, 392, 261.63, 659.25, 440, 293.66, 783.99, 523.25, 329.63, 880, 587.33, 392]`（与开局完全相同）开始。证据：`review/sessions/S2-rain-normal-pause-restart/run.json` 的 `audio_log`（1014 条）及 `04-paused.png`、`05-resumed.png`。
+- **实际**：时钟继续接续。对照 [复核表](audit.md)，原始 S2 中前后两个带打击标记的背景调度起点相距 1960.2 ms，中间另有命中音效，按全部音频事件计最大间隔为 1798.1 ms。恢复后的前 13 个频率事件与开局相同，源码也将步进计数重置。该观察只涉及调度，未以人耳判断音质或静音时长。
 - **定位**：`snapshot/reference/src/main.js:199-215` 的 resume 分支调用 `audio.startMusic(g.chart.bpm,g.seed)`；`snapshot/reference/src/audio.js:73-95` 的 `startMusic` 把 `this._step=0` 后立即 `tick()`。源码行号是评审用的源码定位，未修改。
 - **影响 / 判定**：R9「音乐停；继续原时刻接续」只做到时间冻结、画面续接，BGM 相位未续；D05 从 10 分扣到 7 分，不是红线（不造成卡死、分数/判定仍正确）。D10 也按「音画同步未完全验证」扣 2 分。
 - **建议**：暂停时以 AudioContext suspend/记录调度相位并在 resume 按已过时间重算 `_step`/剩余时值；不要用会清零 `_step` 的 `startMusic` 直接重启。

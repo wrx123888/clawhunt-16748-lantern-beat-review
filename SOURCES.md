@@ -30,3 +30,7 @@
 - 评审观察是**AI 自动化试玩**，不是真人玩家/真人听感/官方验收结论；不借用原包历史 `docs/playtest-feedback.md` 的 98 分作为本轮分数。
 - 未使用第三方素材、外部网络请求、账号、真实用户隐私或生产数据。本地 Chrome 仅作自动化游览器；原始日志保留本机 localhost 端口和路径。
 - 所有来源/授权声明覆盖本轮评审文本、截图、日志、工具脚本及冻结游戏快照。原始游戏快照自身的授权条款见 `snapshot/LICENSE.md` 与 `snapshot/docs/SOURCES.md`，不改动。
+
+## 复核材料的来源
+
+`tools/audit_sessions.py`、`review/audit.md` 和 `review/audit.json` 为本单新增的原创核验脚本、说明及派生统计，依照同包 LICENSE.md 授权。脚本只读本包两批会话、谱面及日志。改动的复跑入口保护存档，不改变受评游戏代码。

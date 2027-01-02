@@ -298,6 +298,11 @@ def main() -> int:
     ok("playtest-rubric.md" in (REVIEW_DIR / "rubric.md").read_text(encoding="utf-8")[:500] if (REVIEW_DIR / "rubric.md").exists() else False, "rubric provenance")
     ok("MANIFEST.sha256" in (ROOT / "README.md").read_text(encoding="utf-8") if (ROOT / "README.md").exists() else False, "README manifest reference")
 
+    # Independent recomputation over both published batches. No bytecode in package.
+    import subprocess
+    check = subprocess.run([sys.executable, "-B", str(ROOT/"tools/audit_sessions.py")],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+    ok(check.returncode == 0, "offline audit: " + (check.stderr or check.stdout)[-350:])
     # --- complete manifest sha256 (excludes itself and .git) ---
     mf = ROOT / "MANIFEST.sha256"
     if mf.is_file():
